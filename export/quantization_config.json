@@ -1,0 +1,125 @@
+{
+  "target": "esp32s3",
+  "precision": "w8a8",
+  "calibration_count": 2048,
+  "source": "TRAIN distribution only",
+  "ppq_commit": "989816732093e080674e2a611bfe44a8ca0dc917",
+  "seed": 20261125,
+  "exponent_scale_repairs": {
+    "residual": [
+      {
+        "op": "/head/head.4/Gemm",
+        "old_scale": 0.03125,
+        "new_scale": 0.5
+      }
+    ],
+    "direct": [
+      {
+        "op": "/head/head.4/Gemm",
+        "old_scale": 0.03125,
+        "new_scale": 0.5
+      }
+    ]
+  },
+  "physical_hardware_verified": false,
+  "python_hash_seed": 20261125,
+  "quantization_config_id_seed": 20261125,
+  "tensor_profiles": {
+    "residual": {
+      "sers": {
+        "exponent": -4,
+        "shape_onnx": [
+          1,
+          18,
+          256
+        ],
+        "shape_target": [
+          1,
+          256,
+          18
+        ],
+        "dtype": "int8"
+      },
+      "scalars": {
+        "exponent": 10,
+        "shape_onnx": [
+          1,
+          135
+        ],
+        "shape_target": [
+          1,
+          135
+        ],
+        "dtype": "int8"
+      },
+      "baseline_log": {
+        "exponent": -1,
+        "shape_onnx": [
+          1,
+          21
+        ],
+        "shape_target": [
+          1,
+          21
+        ],
+        "dtype": "int8"
+      },
+      "concentration_log": {
+        "exponent": -1,
+        "shape_target": [
+          1,
+          21
+        ],
+        "dtype": "int8"
+      },
+      "evaluation_batch_parity": {
+        "validation_samples": 1000,
+        "max_absolute_difference": 0.0,
+        "simulation_batch": 128,
+        "exported_target_batch": 1
+      }
+    },
+    "direct": {
+      "sers": {
+        "exponent": -4,
+        "shape_onnx": [
+          1,
+          18,
+          256
+        ],
+        "shape_target": [
+          1,
+          256,
+          18
+        ],
+        "dtype": "int8"
+      },
+      "scalars": {
+        "exponent": 10,
+        "shape_onnx": [
+          1,
+          135
+        ],
+        "shape_target": [
+          1,
+          135
+        ],
+        "dtype": "int8"
+      },
+      "concentration_log": {
+        "exponent": -1,
+        "shape_target": [
+          1,
+          21
+        ],
+        "dtype": "int8"
+      },
+      "evaluation_batch_parity": {
+        "validation_samples": 1000,
+        "max_absolute_difference": 0.0,
+        "simulation_batch": 128,
+        "exported_target_batch": 1
+      }
+    }
+  }
+}

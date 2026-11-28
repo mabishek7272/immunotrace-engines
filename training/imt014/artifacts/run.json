@@ -1,0 +1,79 @@
+{
+  "seed": 20261128,
+  "device": "mps",
+  "fp32_steps": 5000,
+  "qat_steps": 1000,
+  "seconds": 600.8435786250047,
+  "noise_mixture": 0.5,
+  "supervised_batch": 128,
+  "physics_batch": 8,
+  "loss_weights": [
+    1,
+    0.1,
+    0.1
+  ],
+  "checkpoint": "fixed final QAT step 6000; no early stop or retries",
+  "validation": [
+    {
+      "step": 500,
+      "phase": "fp32",
+      "validation": 0.08704386409372092
+    },
+    {
+      "step": 1000,
+      "phase": "fp32",
+      "validation": 0.08222268329312404
+    },
+    {
+      "step": 1500,
+      "phase": "fp32",
+      "validation": 0.07981436335792144
+    },
+    {
+      "step": 2000,
+      "phase": "fp32",
+      "validation": 0.0782878602668643
+    },
+    {
+      "step": 2500,
+      "phase": "fp32",
+      "validation": 0.07684642261515061
+    },
+    {
+      "step": 3000,
+      "phase": "fp32",
+      "validation": 0.07649646675835053
+    },
+    {
+      "step": 3500,
+      "phase": "fp32",
+      "validation": 0.0757168340558807
+    },
+    {
+      "step": 4000,
+      "phase": "fp32",
+      "validation": 0.07469868042816719
+    },
+    {
+      "step": 4500,
+      "phase": "fp32",
+      "validation": 0.07396981049329042
+    },
+    {
+      "step": 5000,
+      "phase": "fp32",
+      "validation": 0.07208635799586773
+    },
+    {
+      "step": 5500,
+      "phase": "qat",
+      "validation": 0.07217134634653727
+    },
+    {
+      "step": 6000,
+      "phase": "qat",
+      "validation": 0.07205507398893436
+    }
+  ],
+  "tests_scored": false
+}

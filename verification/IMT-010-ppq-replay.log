@@ -1,0 +1,94 @@
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[22:42:11] ConvTranspose Decomposition Pass Running ... Finished.
+[22:42:11] PPQ Quantization Fusion Pass Running ...       Finished.
+[22:42:11] PPQ Quantize Simplify Pass Running ...         Finished.
+[22:42:11] PPQ Parameter Quantization Pass Running ...    Finished.
+[22:42:11] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 1):   2%|▏         | 37/2048 [00:00<00:05, 363.45it/s]Calibration Progress(Phase 1):   4%|▎         | 74/2048 [00:00<00:05, 351.69it/s]Calibration Progress(Phase 1):   6%|▌         | 118/2048 [00:00<00:04, 388.83it/s]Calibration Progress(Phase 1):   8%|▊         | 161/2048 [00:00<00:04, 402.97it/s]Calibration Progress(Phase 1):  10%|▉         | 202/2048 [00:00<00:04, 403.38it/s]Calibration Progress(Phase 1):  12%|█▏        | 243/2048 [00:00<00:04, 398.15it/s]Calibration Progress(Phase 1):  14%|█▍        | 283/2048 [00:00<00:04, 393.28it/s]Calibration Progress(Phase 1):  16%|█▌        | 324/2048 [00:00<00:04, 397.96it/s]Calibration Progress(Phase 1):  18%|█▊        | 364/2048 [00:00<00:04, 397.10it/s]Calibration Progress(Phase 1):  20%|█▉        | 405/2048 [00:01<00:04, 400.18it/s]Calibration Progress(Phase 1):  22%|██▏       | 446/2048 [00:01<00:03, 401.10it/s]Calibration Progress(Phase 1):  24%|██▍       | 488/2048 [00:01<00:03, 405.95it/s]Calibration Progress(Phase 1):  26%|██▌       | 529/2048 [00:01<00:03, 401.88it/s]Calibration Progress(Phase 1):  28%|██▊       | 574/2048 [00:01<00:03, 415.20it/s]Calibration Progress(Phase 1):  31%|███       | 627/2048 [00:01<00:03, 447.93it/s]Calibration Progress(Phase 1):  33%|███▎      | 681/2048 [00:01<00:02, 472.23it/s]Calibration Progress(Phase 1):  36%|███▌      | 734/2048 [00:01<00:02, 486.95it/s]Calibration Progress(Phase 1):  38%|███▊      | 788/2048 [00:01<00:02, 501.41it/s]Calibration Progress(Phase 1):  41%|████      | 841/2048 [00:01<00:02, 507.56it/s]Calibration Progress(Phase 1):  44%|████▎     | 895/2048 [00:02<00:02, 515.75it/s]Calibration Progress(Phase 1):  46%|████▌     | 947/2048 [00:02<00:02, 516.10it/s]Calibration Progress(Phase 1):  49%|████▉     | 999/2048 [00:02<00:02, 507.17it/s]Calibration Progress(Phase 1):  51%|█████▏    | 1050/2048 [00:02<00:02, 482.74it/s]Calibration Progress(Phase 1):  54%|█████▍    | 1102/2048 [00:02<00:01, 491.56it/s]Calibration Progress(Phase 1):  56%|█████▋    | 1156/2048 [00:02<00:01, 503.70it/s]Calibration Progress(Phase 1):  59%|█████▉    | 1210/2048 [00:02<00:01, 512.21it/s]Calibration Progress(Phase 1):  62%|██████▏   | 1265/2048 [00:02<00:01, 523.18it/s]Calibration Progress(Phase 1):  64%|██████▍   | 1320/2048 [00:02<00:01, 528.83it/s]Calibration Progress(Phase 1):  67%|██████▋   | 1373/2048 [00:03<00:01, 464.69it/s]Calibration Progress(Phase 1):  70%|██████▉   | 1424/2048 [00:03<00:01, 476.62it/s]Calibration Progress(Phase 1):  72%|███████▏  | 1477/2048 [00:03<00:01, 490.15it/s]Calibration Progress(Phase 1):  75%|███████▌  | 1546/2048 [00:03<00:00, 546.39it/s]Calibration Progress(Phase 1):  80%|███████▉  | 1632/2048 [00:03<00:00, 636.30it/s]Calibration Progress(Phase 1):  84%|████████▍ | 1716/2048 [00:03<00:00, 693.80it/s]Calibration Progress(Phase 1):  88%|████████▊ | 1800/2048 [00:03<00:00, 736.12it/s]Calibration Progress(Phase 1):  92%|█████████▏| 1886/2048 [00:03<00:00, 772.26it/s]Calibration Progress(Phase 1):  96%|█████████▋| 1973/2048 [00:03<00:00, 799.91it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:03<00:00, 523.47it/s]
+Calibration Progress(Phase 2):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 2):   3%|▎         | 63/2048 [00:00<00:03, 628.32it/s]Calibration Progress(Phase 2):   6%|▋         | 130/2048 [00:00<00:02, 651.87it/s]Calibration Progress(Phase 2):  10%|▉         | 198/2048 [00:00<00:02, 661.15it/s]Calibration Progress(Phase 2):  13%|█▎        | 265/2048 [00:00<00:02, 654.77it/s]Calibration Progress(Phase 2):  16%|█▋        | 333/2048 [00:00<00:02, 660.46it/s]Calibration Progress(Phase 2):  20%|█▉        | 402/2048 [00:00<00:02, 668.66it/s]Calibration Progress(Phase 2):  23%|██▎       | 470/2048 [00:00<00:02, 670.89it/s]Calibration Progress(Phase 2):  26%|██▋       | 538/2048 [00:00<00:02, 671.87it/s]Calibration Progress(Phase 2):  30%|██▉       | 606/2048 [00:00<00:02, 673.22it/s]Calibration Progress(Phase 2):  33%|███▎      | 678/2048 [00:01<00:01, 685.07it/s]Calibration Progress(Phase 2):  37%|███▋      | 749/2048 [00:01<00:01, 690.51it/s]Calibration Progress(Phase 2):  40%|███▉      | 819/2048 [00:01<00:01, 691.55it/s]Calibration Progress(Phase 2):  43%|████▎     | 889/2048 [00:01<00:01, 681.10it/s]Calibration Progress(Phase 2):  47%|████▋     | 959/2048 [00:01<00:01, 684.43it/s]Calibration Progress(Phase 2):  50%|█████     | 1028/2048 [00:01<00:01, 682.07it/s]Calibration Progress(Phase 2):  54%|█████▎    | 1098/2048 [00:01<00:01, 685.01it/s]Calibration Progress(Phase 2):  57%|█████▋    | 1167/2048 [00:01<00:01, 682.93it/s]Calibration Progress(Phase 2):  60%|██████    | 1236/2048 [00:01<00:01, 672.43it/s]Calibration Progress(Phase 2):  64%|██████▎   | 1304/2048 [00:01<00:01, 669.91it/s]Calibration Progress(Phase 2):  67%|██████▋   | 1372/2048 [00:02<00:01, 666.36it/s]Calibration Progress(Phase 2):  70%|███████   | 1439/2048 [00:02<00:00, 660.24it/s]Calibration Progress(Phase 2):  74%|███████▎  | 1506/2048 [00:02<00:00, 655.27it/s]Calibration Progress(Phase 2):  77%|███████▋  | 1572/2048 [00:02<00:00, 652.37it/s]Calibration Progress(Phase 2):  80%|████████  | 1641/2048 [00:02<00:00, 661.08it/s]Calibration Progress(Phase 2):  83%|████████▎ | 1710/2048 [00:02<00:00, 668.62it/s]Calibration Progress(Phase 2):  87%|████████▋ | 1777/2048 [00:02<00:00, 658.46it/s]Calibration Progress(Phase 2):  90%|█████████ | 1845/2048 [00:02<00:00, 663.63it/s]Calibration Progress(Phase 2):  94%|█████████▎| 1915/2048 [00:02<00:00, 672.47it/s]Calibration Progress(Phase 2):  97%|█████████▋| 1983/2048 [00:02<00:00, 672.91it/s]Calibration Progress(Phase 2): 100%|██████████| 2048/2048 [00:03<00:00, 671.26it/s]
+Finished.
+[22:42:18] PPQ Quantization Alignment Pass Running ...    Finished.
+[22:42:18] PPQ Passive Parameter Quantization Running ... Finished.
+[22:42:18] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [22]
+Num of Quantized Op:          [22]
+Num of Variable:              [41]
+Num of Quantized Var:         [41]
+------- Quantization Snapshot ------
+Num of Quant Config:          [62]
+ACTIVATED:                    [21]
+OVERLAPPED:                   [27]
+PASSIVE:                      [14]
+Network Quantization Finished.
+Analysing Graphwise Quantization Error(Phrase 1)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 1):: 100%|██████████| 8/8 [00:00<00:00, 161.18it/s]
+Analysing Graphwise Quantization Error(Phrase 2)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 2):: 100%|██████████| 8/8 [00:00<00:00, 133.12it/s]
+Layer                      | NOISE:SIGNAL POWER RATIO 
+/head/head.4/Gemm:         | ████████████████████ | 136.973%
+/scalar/scalar.0/Gemm:     | ███████████████      | 100.000%
+/scalar/scalar.2/Gemm:     | ██████████████       | 94.996%
+/head/head.2/Gemm:         | ██████████████       | 94.058%
+/head/head.0/Gemm:         | █████████████        | 89.519%
+/spectral/spectral.3/Conv: |                      | 0.114%
+/spectral/spectral.6/Conv: |                      | 0.051%
+/spectral/spectral.0/Conv: |                      | 0.010%
+Analysing Layerwise quantization error::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Layerwise quantization error:: 100%|██████████| 8/8 [00:00<00:00, 125.50it/s]
+Layer                      | NOISE:SIGNAL POWER RATIO 
+/scalar/scalar.0/Gemm:     | ████████████████████ | 9.250%
+/head/head.4/Gemm:         | █                    | 0.329%
+/head/head.2/Gemm:         |                      | 0.052%
+/head/head.0/Gemm:         |                      | 0.041%
+/scalar/scalar.2/Gemm:     |                      | 0.018%
+/spectral/spectral.0/Conv: |                      | 0.000%
+/spectral/spectral.6/Conv: |                      | 0.000%
+/spectral/spectral.3/Conv: |                      | 0.000%
+[38;5;2m[INFO][ESPDL][2026-11-25 22:42:18]:  [mskip not QuantableOperation
+[22:42:18] ConvTranspose Decomposition Pass Running ... Finished.
+[22:42:18] PPQ Quantization Fusion Pass Running ...       Finished.
+[22:42:18] PPQ Quantize Simplify Pass Running ...         Finished.
+[22:42:18] PPQ Parameter Quantization Pass Running ...    Finished.
+[22:42:19] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 1):   4%|▍         | 91/2048 [00:00<00:02, 905.59it/s]Calibration Progress(Phase 1):   9%|▉         | 182/2048 [00:00<00:02, 892.53it/s]Calibration Progress(Phase 1):  13%|█▎        | 272/2048 [00:00<00:02, 873.54it/s]Calibration Progress(Phase 1):  18%|█▊        | 365/2048 [00:00<00:01, 893.72it/s]Calibration Progress(Phase 1):  22%|██▏       | 455/2048 [00:00<00:01, 887.21it/s]Calibration Progress(Phase 1):  27%|██▋       | 544/2048 [00:00<00:01, 868.43it/s]Calibration Progress(Phase 1):  31%|███       | 631/2048 [00:00<00:01, 863.52it/s]Calibration Progress(Phase 1):  35%|███▌      | 718/2048 [00:00<00:01, 851.74it/s]Calibration Progress(Phase 1):  40%|███▉      | 812/2048 [00:00<00:01, 877.25it/s]Calibration Progress(Phase 1):  44%|████▍     | 902/2048 [00:01<00:01, 883.87it/s]Calibration Progress(Phase 1):  48%|████▊     | 991/2048 [00:01<00:01, 876.33it/s]Calibration Progress(Phase 1):  53%|█████▎    | 1079/2048 [00:01<00:01, 871.79it/s]Calibration Progress(Phase 1):  57%|█████▋    | 1168/2048 [00:01<00:01, 875.25it/s]Calibration Progress(Phase 1):  61%|██████▏   | 1257/2048 [00:01<00:00, 877.79it/s]Calibration Progress(Phase 1):  66%|██████▌   | 1345/2048 [00:01<00:00, 873.41it/s]Calibration Progress(Phase 1):  70%|██████▉   | 1433/2048 [00:01<00:00, 826.34it/s]Calibration Progress(Phase 1):  74%|███████▍  | 1517/2048 [00:01<00:00, 818.85it/s]Calibration Progress(Phase 1):  78%|███████▊  | 1600/2048 [00:01<00:00, 717.93it/s]Calibration Progress(Phase 1):  82%|████████▏ | 1680/2048 [00:02<00:00, 737.73it/s]Calibration Progress(Phase 1):  86%|████████▌ | 1760/2048 [00:02<00:00, 753.45it/s]Calibration Progress(Phase 1):  90%|████████▉ | 1838/2048 [00:02<00:00, 760.82it/s]Calibration Progress(Phase 1):  94%|█████████▎| 1918/2048 [00:02<00:00, 769.57it/s]Calibration Progress(Phase 1):  97%|█████████▋| 1996/2048 [00:02<00:00, 762.72it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:02<00:00, 824.08it/s]
+Calibration Progress(Phase 2):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 2):   3%|▎         | 61/2048 [00:00<00:03, 598.95it/s]Calibration Progress(Phase 2):   6%|▌         | 121/2048 [00:00<00:03, 586.12it/s]Calibration Progress(Phase 2):   9%|▉         | 181/2048 [00:00<00:03, 589.89it/s]Calibration Progress(Phase 2):  12%|█▏        | 241/2048 [00:00<00:03, 593.71it/s]Calibration Progress(Phase 2):  15%|█▍        | 301/2048 [00:00<00:02, 584.53it/s]Calibration Progress(Phase 2):  18%|█▊        | 361/2048 [00:00<00:02, 586.14it/s]Calibration Progress(Phase 2):  21%|██        | 422/2048 [00:00<00:02, 591.59it/s]Calibration Progress(Phase 2):  24%|██▎       | 482/2048 [00:00<00:02, 591.98it/s]Calibration Progress(Phase 2):  27%|██▋       | 544/2048 [00:00<00:02, 598.62it/s]Calibration Progress(Phase 2):  30%|██▉       | 606/2048 [00:01<00:02, 603.69it/s]Calibration Progress(Phase 2):  33%|███▎      | 668/2048 [00:01<00:02, 608.29it/s]Calibration Progress(Phase 2):  36%|███▌      | 734/2048 [00:01<00:02, 621.44it/s]Calibration Progress(Phase 2):  39%|███▉      | 802/2048 [00:01<00:01, 636.81it/s]Calibration Progress(Phase 2):  43%|████▎     | 873/2048 [00:01<00:01, 656.15it/s]Calibration Progress(Phase 2):  46%|████▌     | 945/2048 [00:01<00:01, 672.50it/s]Calibration Progress(Phase 2):  50%|████▉     | 1016/2048 [00:01<00:01, 682.21it/s]Calibration Progress(Phase 2):  53%|█████▎    | 1088/2048 [00:01<00:01, 692.13it/s]Calibration Progress(Phase 2):  57%|█████▋    | 1162/2048 [00:01<00:01, 704.56it/s]Calibration Progress(Phase 2):  60%|██████    | 1239/2048 [00:01<00:01, 720.96it/s]Calibration Progress(Phase 2):  64%|██████▍   | 1312/2048 [00:02<00:01, 705.78it/s]Calibration Progress(Phase 2):  68%|██████▊   | 1383/2048 [00:02<00:00, 689.99it/s]Calibration Progress(Phase 2):  71%|███████   | 1453/2048 [00:02<00:00, 684.32it/s]Calibration Progress(Phase 2):  74%|███████▍  | 1522/2048 [00:02<00:00, 682.15it/s]Calibration Progress(Phase 2):  78%|███████▊  | 1593/2048 [00:02<00:00, 689.29it/s]Calibration Progress(Phase 2):  81%|████████▏ | 1664/2048 [00:02<00:00, 693.93it/s]Calibration Progress(Phase 2):  85%|████████▍ | 1734/2048 [00:02<00:00, 694.64it/s]Calibration Progress(Phase 2):  88%|████████▊ | 1807/2048 [00:02<00:00, 702.30it/s]Calibration Progress(Phase 2):  92%|█████████▏| 1878/2048 [00:02<00:00, 701.90it/s]Calibration Progress(Phase 2):  95%|█████████▌| 1950/2048 [00:02<00:00, 706.77it/s]Calibration Progress(Phase 2):  99%|█████████▊| 2021/2048 [00:03<00:00, 705.85it/s]Calibration Progress(Phase 2): 100%|██████████| 2048/2048 [00:03<00:00, 660.98it/s]
+Finished.
+[22:42:24] PPQ Quantization Alignment Pass Running ...    Finished.
+[22:42:24] PPQ Passive Parameter Quantization Running ... Finished.
+[22:42:24] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [21]
+Num of Quantized Op:          [21]
+Num of Variable:              [39]
+Num of Quantized Var:         [39]
+------- Quantization Snapshot ------
+Num of Quant Config:          [59]
+ACTIVATED:                    [21]
+OVERLAPPED:                   [27]
+PASSIVE:                      [11]
+Network Quantization Finished.
+Analysing Graphwise Quantization Error(Phrase 1)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 1):: 100%|██████████| 8/8 [00:00<00:00, 154.59it/s]
+Analysing Graphwise Quantization Error(Phrase 2)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 2):: 100%|██████████| 8/8 [00:00<00:00, 121.42it/s]
+Layer                      | NOISE:SIGNAL POWER RATIO 
+/scalar/scalar.0/Gemm:     | ████████████████████ | 100.000%
+/head/head.2/Gemm:         | ███████████████████  | 93.756%
+/scalar/scalar.2/Gemm:     | ███████████████████  | 92.540%
+/head/head.0/Gemm:         | ██████████████████   | 87.752%
+/head/head.4/Gemm:         | █████████████████    | 87.497%
+/spectral/spectral.3/Conv: |                      | 0.136%
+/spectral/spectral.6/Conv: |                      | 0.055%
+/spectral/spectral.0/Conv: |                      | 0.020%
+Analysing Layerwise quantization error::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Layerwise quantization error:: 100%|██████████| 8/8 [00:00<00:00, 126.38it/s]
+Layer                      | NOISE:SIGNAL POWER RATIO 
+/scalar/scalar.0/Gemm:     | ████████████████████ | 17.538%
+/head/head.4/Gemm:         |                      | 0.098%
+/head/head.0/Gemm:         |                      | 0.083%
+/head/head.2/Gemm:         |                      | 0.023%
+/scalar/scalar.2/Gemm:     |                      | 0.016%
+/spectral/spectral.0/Conv: |                      | 0.000%
+/spectral/spectral.6/Conv: |                      | 0.000%
+/spectral/spectral.3/Conv: |                      | 0.000%
+[38;5;2m[INFO][ESPDL][2026-11-25 22:42:24]:  [mskip not QuantableOperation

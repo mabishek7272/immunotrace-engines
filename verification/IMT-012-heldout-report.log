@@ -1,0 +1,29 @@
+---
+tests_scored: true
+evaluation_date: 2026-11-26
+single_pass: true
+---
+# IMT-012 held-out test results
+
+One authorized read-only scoring pass over 48,000 spectra: TEST_ID and TEST_NOISE, each 12,000 per revision. No model weights, calibration statistics, skip gates, fallback masks, exports, or frozen prior artifacts were changed. The historical stop-gate/export metadata remains untouched; tests_scored is recorded here and in new evaluation evidence only.
+
+## Pre/post integrity
+
+INT8 binary: 139,584 bytes, SHA-256 `4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d`. All 97 prior IMT-010/011 reference artifact hashes verified before and after scoring. The protected snapshot includes both export runs, weights, normalization constants, masks, frozen test arrays, original optics-core source/header and the IMT-012 Rust adapter. All remain byte-identical.
+
+The single pass took 31.327 seconds on the host. This is not ESP32-S3 timing. A create-exclusive scoring marker prevents an accidental second pass; model predictions are retained for audit without another forward pass.
+
+## Summary joint passes /21
+
+A pass requires MAPE <5% AND MAE/healthy-ISF-reference-width <5%. No QC exclusion is applied. All variants use the same per-analyte baseline-valid sample intersection, with valid/unavailable counts in the detailed table/CSV; 12,000 source records per cohort are retained. This avoids silently scoring baseline missing estimates as zero or unfairly comparing different patient subsets. TAC (index 6) is excluded.
+
+| Variant | TEST_ID A | TEST_ID B | TEST_NOISE A | TEST_NOISE B |
+|---|---:|---:|---:|---:|
+|baseline|6/21|6/21|4/21|4/21|
+|fp32_gated|10/21|7/21|6/21|5/21|
+|raw_int8|6/21|6/21|4/21|5/21|
+|selected_int8|6/21|7/21|4/21|5/21|
+
+The all-analyte <5% target is not met. The raw INT8 collapse from IMT-010/011 is resolved at the pass-count level, but quantization still reduces FP32 performance. No test result was used to modify validation-selected masks or choose a different model.
+
+

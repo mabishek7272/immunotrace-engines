@@ -1,0 +1,4 @@
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+    Checking immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Checking imt012-readonly-eval v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/training/imt012_eval/bridge)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.44s

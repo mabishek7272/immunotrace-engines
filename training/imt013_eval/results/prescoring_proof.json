@@ -1,0 +1,10 @@
+{
+  "frozen_exporter_vector_output_lsb_difference": 0,
+  "output_codes_checked": 176,
+  "embedded_binary_exporter_vector_lsb_difference": 0,
+  "calibration_rerun": false,
+  "adapter_input_lsb_difference": 0,
+  "adapter_output_bit_difference": 0,
+  "compiled_adapter": "immunotrace-features013",
+  "revision_masks_frozen": true
+}

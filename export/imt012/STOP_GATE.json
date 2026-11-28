@@ -1,0 +1,15 @@
+{
+  "steps_1_to_5_complete": true,
+  "final_test_scoring_authorized": false,
+  "tests_scored": false,
+  "legacy_reference_files_verified": 97,
+  "calibration_min": -10.0,
+  "calibration_max": 10.0,
+  "binary_bytes": 139584,
+  "sha256_run1": "4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d",
+  "sha256_run2": "4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d",
+  "scalar_input_exponent": -6,
+  "coarsening_repairs": 0,
+  "zero_lsb_parity": true,
+  "workspace_tests": 42
+}

@@ -1,0 +1,127 @@
+{
+  "seeds": {
+    "validation": 281474976710656,
+    "id": 562949953421312,
+    "noise": 844424930131968,
+    "interference": 1125899906842624,
+    "calibration": 1407374883553280,
+    "audit": 1688849860263936,
+    "train": 1970324836974592
+  },
+  "split_unit": "subject_pair",
+  "fixture_calibration": false,
+  "counts": {
+    "validation": 2400,
+    "id": 12000,
+    "noise": 12000,
+    "interference": 12000
+  },
+  "definitions": {
+    "A": {
+      "validation": {
+        "rev": "A",
+        "noise_scale": 1.0
+      },
+      "id": {
+        "rev": "A",
+        "noise_scale": 1.0
+      },
+      "noise": {
+        "rev": "A",
+        "noise_scale": [
+          1.5,
+          2.0
+        ],
+        "gain_drift": [
+          0.95,
+          1.05
+        ],
+        "absorbance_drift": [
+          -0.003,
+          0.003
+        ],
+        "sers_baseline_drift": [
+          -0.01,
+          0.01
+        ]
+      },
+      "interference": {
+        "rev": "A",
+        "noise_scale": 1.0,
+        "hemolysis": [
+          0.4,
+          3.0
+        ],
+        "hsa": [
+          0.0003,
+          0.00045
+        ],
+        "lipemia": [
+          0.8,
+          2.0
+        ],
+        "bilirubin": [
+          2e-05,
+          5e-05
+        ],
+        "curcuminoids_uM": [
+          3.0,
+          8.0
+        ]
+      }
+    },
+    "B": {
+      "validation": {
+        "rev": "B",
+        "noise_scale": 1.0
+      },
+      "id": {
+        "rev": "B",
+        "noise_scale": 1.0
+      },
+      "noise": {
+        "rev": "B",
+        "noise_scale": [
+          1.5,
+          2.0
+        ],
+        "gain_drift": [
+          0.95,
+          1.05
+        ],
+        "absorbance_drift": [
+          -0.003,
+          0.003
+        ],
+        "sers_baseline_drift": [
+          -0.01,
+          0.01
+        ]
+      },
+      "interference": {
+        "rev": "B",
+        "noise_scale": 1.0,
+        "hemolysis": [
+          0.4,
+          3.0
+        ],
+        "hsa": [
+          0.0003,
+          0.00045
+        ],
+        "lipemia": [
+          0.8,
+          2.0
+        ],
+        "bilirubin": [
+          2e-05,
+          5e-05
+        ],
+        "curcuminoids_uM": [
+          3.0,
+          8.0
+        ]
+      }
+    }
+  }
+}

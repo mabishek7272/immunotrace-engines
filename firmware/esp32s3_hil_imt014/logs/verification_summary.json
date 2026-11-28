@@ -1,0 +1,21 @@
+{
+  "prior_hashes_pass": 276,
+  "test_hashes_pass": 4,
+  "binary_bytes": 139584,
+  "binary_sha256": "fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3",
+  "cargo_workspace_tests": 50,
+  "python_tests": 20,
+  "python_existing_deprecation_warnings": 1,
+  "cpp_host_ctest_pass": true,
+  "cmake_host_build_pass": true,
+  "idf_component_cmake_syntax_only_pass": true,
+  "idf_py": null,
+  "actual_idf_build_verified": false,
+  "physical_hil_verified": false,
+  "csv_rows": 1056,
+  "clinical_TAC_measured": false,
+  "evaluate_function_sha256": "8dd00f05256186593b71366e1a2ac75f17b689036b01ab6663426b9ffff7049d",
+  "cross_language_runtime_layout_guard": true,
+  "staticlib_riscv_check_pass": true,
+  "staticlib_clippy_pass": true
+}

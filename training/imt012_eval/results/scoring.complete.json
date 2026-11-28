@@ -1,0 +1,9 @@
+{
+  "tests_scored": true,
+  "spectra": 48000,
+  "seconds": 31.327013834001264,
+  "unchanged_legacy_files": 97,
+  "protected_hashes_unchanged": true,
+  "binary_sha256": "4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d",
+  "scope": "host frozen quantization execution; no physical ESP32-S3 inference"
+}

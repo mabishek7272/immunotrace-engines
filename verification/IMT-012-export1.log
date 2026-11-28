@@ -1,0 +1,31 @@
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[23:41:07] ConvTranspose Decomposition Pass Running ... Finished.
+[23:41:07] PPQ Quantization Fusion Pass Running ...       Finished.
+[23:41:07] PPQ Quantize Simplify Pass Running ...         Finished.
+[23:41:07] PPQ Parameter Quantization Pass Running ...    Finished.
+[23:41:07] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 1):   6%|▋         | 128/2048 [00:00<00:01, 1271.24it/s]Calibration Progress(Phase 1):  13%|█▎        | 262/2048 [00:00<00:01, 1309.03it/s]Calibration Progress(Phase 1):  19%|█▉        | 393/2048 [00:00<00:01, 1270.15it/s]Calibration Progress(Phase 1):  26%|██▌       | 528/2048 [00:00<00:01, 1300.35it/s]Calibration Progress(Phase 1):  32%|███▏      | 665/2048 [00:00<00:01, 1324.36it/s]Calibration Progress(Phase 1):  39%|███▉      | 802/2048 [00:00<00:00, 1339.44it/s]Calibration Progress(Phase 1):  46%|████▌     | 940/2048 [00:00<00:00, 1350.17it/s]Calibration Progress(Phase 1):  53%|█████▎    | 1077/2048 [00:00<00:00, 1355.94it/s]Calibration Progress(Phase 1):  59%|█████▉    | 1213/2048 [00:00<00:00, 1243.25it/s]Calibration Progress(Phase 1):  66%|██████▌   | 1349/2048 [00:01<00:00, 1276.49it/s]Calibration Progress(Phase 1):  73%|███████▎  | 1486/2048 [00:01<00:00, 1302.33it/s]Calibration Progress(Phase 1):  79%|███████▉  | 1622/2048 [00:01<00:00, 1318.72it/s]Calibration Progress(Phase 1):  86%|████████▌ | 1760/2048 [00:01<00:00, 1333.98it/s]Calibration Progress(Phase 1):  93%|█████████▎| 1897/2048 [00:01<00:00, 1344.66it/s]Calibration Progress(Phase 1):  99%|█████████▉| 2034/2048 [00:01<00:00, 1351.49it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:01<00:00, 1321.05it/s]
+Calibration Progress(Phase 2):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 2):   5%|▌         | 104/2048 [00:00<00:01, 1032.69it/s]Calibration Progress(Phase 2):  10%|█         | 211/2048 [00:00<00:01, 1051.96it/s]Calibration Progress(Phase 2):  16%|█▌        | 318/2048 [00:00<00:01, 1059.22it/s]Calibration Progress(Phase 2):  21%|██        | 424/2048 [00:00<00:01, 1059.44it/s]Calibration Progress(Phase 2):  26%|██▌       | 531/2048 [00:00<00:01, 1060.39it/s]Calibration Progress(Phase 2):  31%|███       | 638/2048 [00:00<00:01, 1060.80it/s]Calibration Progress(Phase 2):  36%|███▋      | 745/2048 [00:00<00:01, 1060.77it/s]Calibration Progress(Phase 2):  42%|████▏     | 852/2048 [00:00<00:01, 1060.53it/s]Calibration Progress(Phase 2):  47%|████▋     | 959/2048 [00:00<00:01, 1060.71it/s]Calibration Progress(Phase 2):  52%|█████▏    | 1066/2048 [00:01<00:00, 1061.63it/s]Calibration Progress(Phase 2):  57%|█████▋    | 1173/2048 [00:01<00:00, 1062.50it/s]Calibration Progress(Phase 2):  62%|██████▎   | 1280/2048 [00:01<00:00, 1062.94it/s]Calibration Progress(Phase 2):  68%|██████▊   | 1387/2048 [00:01<00:00, 1061.44it/s]Calibration Progress(Phase 2):  73%|███████▎  | 1494/2048 [00:01<00:00, 1061.57it/s]Calibration Progress(Phase 2):  78%|███████▊  | 1601/2048 [00:01<00:00, 1061.86it/s]Calibration Progress(Phase 2):  83%|████████▎ | 1708/2048 [00:01<00:00, 1057.74it/s]Calibration Progress(Phase 2):  89%|████████▊ | 1814/2048 [00:01<00:00, 1056.06it/s]Calibration Progress(Phase 2):  94%|█████████▍| 1920/2048 [00:01<00:00, 1055.02it/s]Calibration Progress(Phase 2):  99%|█████████▉| 2026/2048 [00:01<00:00, 1054.80it/s]Calibration Progress(Phase 2): 100%|██████████| 2048/2048 [00:01<00:00, 1058.50it/s]
+Finished.
+[23:41:11] PPQ Quantization Alignment Pass Running ...    Finished.
+[23:41:11] PPQ Passive Parameter Quantization Running ... Finished.
+[23:41:11] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [24]
+Num of Quantized Op:          [24]
+Num of Variable:              [45]
+Num of Quantized Var:         [45]
+------- Quantization Snapshot ------
+Num of Quant Config:          [68]
+ACTIVATED:                    [25]
+OVERLAPPED:                   [28]
+PASSIVE:                      [15]
+Network Quantization Finished.
+[38;5;2m[INFO][ESPDL][2026-11-25 23:41:11]:  [mskip not QuantableOperation
+{'seed': 20261125, 'python_hash_seed': 20261125, 'configuration_id_seed': 20261125, 'profiles': {'sers': {'exponent': -4, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'scalars': {'exponent': -6, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'baseline_log': {'exponent': -5, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'concentration_log': {'exponent': -5, 'offset': 0.0}}, 'operator_exponent_audit': [{'name': '/spectral/spectral.0/Conv', 'type': 'Conv', 'input_exponent': -4, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 7}, {'name': '/scalar/scalar.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -8, 'output_exponent': -5, 'margin': 9}, {'name': '/Mul_1', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -5, 'output_exponent': -5, 'margin': 6}, {'name': '/scalar/scalar.2/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 8}, {'name': '/spectral/spectral.3/Conv', 'type': 'Conv', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 7}, {'name': '/spectral/spectral.6/Conv', 'type': 'Conv', 'input_exponent': -8, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 9}, {'name': '/head/head.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 9}, {'name': '/head/head.2/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -5, 'margin': 10}, {'name': '/head/head.4/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -8, 'output_exponent': -6, 'margin': 7}, {'name': '/Mul_2', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -6, 'output_exponent': -5, 'margin': 7}], 'coarsening_repairs': [], 'bytes': 139584, 'sha256': '4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d', 'calibration_scalar_min': -10.0, 'calibration_scalar_max': 10.0, 'tests_scored': False}

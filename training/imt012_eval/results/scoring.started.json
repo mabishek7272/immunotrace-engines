@@ -1,0 +1,1 @@
+{"authorized": true, "seed": 20261125, "variants": ["baseline", "fp32_gated", "raw_int8", "selected_int8"]}

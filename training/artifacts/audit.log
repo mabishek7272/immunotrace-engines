@@ -1,0 +1,70 @@
+/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/training/immunotrace/audit.py:43: RuntimeWarning: divide by zero encountered in matmul
+  conditional[a].append(float(np.linalg.norm(white-q@(q.T@white))))
+/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/training/immunotrace/audit.py:43: RuntimeWarning: overflow encountered in matmul
+  conditional[a].append(float(np.linalg.norm(white-q@(q.T@white))))
+/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/training/immunotrace/audit.py:43: RuntimeWarning: invalid value encountered in matmul
+  conditional[a].append(float(np.linalg.norm(white-q@(q.T@white))))
+audit A 32
+audit A 64
+audit A 96
+audit A 128
+audit A 160
+audit A 192
+audit A 224
+audit A 256
+audit A 288
+audit A 320
+audit A 352
+audit A 384
+audit A 416
+audit A 448
+audit A 480
+audit A 512
+audit A 544
+audit A 576
+audit A 608
+audit A 640
+audit A 672
+audit A 704
+audit A 736
+audit A 768
+audit A 800
+audit A 832
+audit A 864
+audit A 896
+audit A 928
+audit A 960
+audit A 992
+audit A 1024
+audit B 32
+audit B 64
+audit B 96
+audit B 128
+audit B 160
+audit B 192
+audit B 224
+audit B 256
+audit B 288
+audit B 320
+audit B 352
+audit B 384
+audit B 416
+audit B 448
+audit B 480
+audit B 512
+audit B 544
+audit B 576
+audit B 608
+audit B 640
+audit B 672
+audit B 704
+audit B 736
+audit B 768
+audit B 800
+audit B 832
+audit B 864
+audit B 896
+audit B 928
+audit B 960
+audit B 992
+audit B 1024

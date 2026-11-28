@@ -1,0 +1,28 @@
+   Compiling immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/lib.rs (target/debug/build/immunotrace-features012/885709940c89c934/out/immunotrace_features012-885709940c89c934)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parity.rs (target/debug/build/immunotrace-features012/9cd8c72cecbedd5b/out/parity-9cd8c72cecbedd5b)
+
+running 4 tests
+target binding names and input/output 16-byte alignment verified
+test target_bindings_are_named_and_aligned ... ok
+negative half steps -0.5/-1.5/-2.5 -> 0/-1/-2; 0 LSB
+test negative_half_steps ... ok
+all 49 discrete channels bypass z-score; SHBG 79=0; continuous values bounded [-10,10]
+test binary_bypass_and_continuous_clamp ... ok
+8 exporter vectors: 0 LSB difference, NCL->NWC and all scalar/baseline inputs
+test exported_vectors_zero_lsb ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests immunotrace_features012
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

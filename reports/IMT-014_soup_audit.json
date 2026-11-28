@@ -1,0 +1,1214 @@
+{
+  "target_espdl_version": "3.3.14",
+  "target_esp_idf_min": "5.5.6",
+  "quantization_config_sha256": "9242976951d0cf16fe52063155cab7acbcd89d97eaadd93241ec171f091c8f3b",
+  "onnx_sha256": "69364d8f8fb358a06178955efb9e3729072d2156a64427be306d103594c407b5",
+  "hazard": "HAZ-SW-01",
+  "soup": "SOUP-05",
+  "status": "PASS",
+  "hard_blockers": [],
+  "binary_sha256": "fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3",
+  "flatbuffer_container": "EDL2, unencrypted, payload offset16",
+  "flatbuffer_nodes": [
+    {
+      "name": "/spectral/spectral.0/Conv",
+      "op": "Conv",
+      "attributes": {
+        "activation": "Relu",
+        "group": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "sers",
+          "dtype": "INT8",
+          "exponents": [
+            -4
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.0.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.0.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -13
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/scalar/scalar.0/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Relu",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "scalars",
+          "dtype": "INT8",
+          "exponents": [
+            -6
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.scalar.0.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.scalar.0.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -13
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/scalar/scalar.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.2/AveragePool",
+      "op": "AveragePool",
+      "attributes": {
+        "ceil_mode": 0,
+        "count_include_pad": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.2/AveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/scalar/scalar.2/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Relu",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "/scalar/scalar.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.scalar.2.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.scalar.2.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -13
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/scalar/scalar.3/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.3/Conv",
+      "op": "Conv",
+      "attributes": {
+        "activation": "Relu",
+        "group": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.2/AveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.3.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.3.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -14
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.4/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.5/AveragePool",
+      "op": "AveragePool",
+      "attributes": {
+        "ceil_mode": 0,
+        "count_include_pad": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.4/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.5/AveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.6/Conv",
+      "op": "Conv",
+      "attributes": {
+        "activation": "Relu",
+        "group": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.5/AveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.6.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.spectral.6.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -16
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.7/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.8/GlobalAveragePool",
+      "op": "GlobalAveragePool",
+      "attributes": {
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.7/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.8/GlobalAveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "PPQ_Operation_0",
+      "op": "Transpose",
+      "attributes": {
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.8/GlobalAveragePool_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "PPQ_Variable_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/spectral/spectral.9/Flatten",
+      "op": "Flatten",
+      "attributes": {
+        "axis": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "PPQ_Variable_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/spectral/spectral.9/Flatten_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "PPQ_Operation_1",
+      "op": "RequantizeLinear",
+      "attributes": {
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/spectral/spectral.9/Flatten_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "PPQ_Variable_2",
+          "dtype": "FLOAT",
+          "exponents": [
+            0
+          ],
+          "bit_width": 32
+        },
+        {
+          "name": "PPQ_Variable_3",
+          "dtype": "INT8",
+          "exponents": [
+            0
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "PPQ_Variable_1",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/Concat",
+      "op": "Concat",
+      "attributes": {
+        "axis": 1,
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "PPQ_Variable_1",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "/scalar/scalar.3/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/Concat_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/head.0/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Relu",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "/Concat_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.0.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.0.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -13
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/head.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -6
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/head.2/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Relu",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "/head.1/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -6
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.2.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.2.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -14
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/head.3/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -4
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/head.4/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Linear",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "/head.3/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -4
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.4.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.head.4.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -12
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/head.4/Gemm_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/direct/Gemm",
+      "op": "Gemm",
+      "attributes": {
+        "activation": "Linear",
+        "quant_type": "S8",
+        "transB": 0
+      },
+      "inputs": [
+        {
+          "name": "/head.3/Relu_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -4
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.direct.weight",
+          "dtype": "INT8",
+          "exponents": [
+            -9
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "model.direct.bias",
+          "dtype": "INT32",
+          "exponents": [
+            -13
+          ],
+          "bit_width": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "direct_log",
+          "dtype": "INT8",
+          "exponents": [
+            -6
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/Tanh",
+      "op": "Tanh",
+      "attributes": {
+        "lut": "Tanh_lut_0",
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/head.4/Gemm_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -5
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/Tanh_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        }
+      ]
+    },
+    {
+      "name": "/Mul",
+      "op": "Mul",
+      "attributes": {
+        "quant_type": "S8"
+      },
+      "inputs": [
+        {
+          "name": "/Tanh_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        },
+        {
+          "name": "/Constant_output_0",
+          "dtype": "INT8",
+          "exponents": [
+            -7
+          ],
+          "bit_width": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "delta_log",
+          "dtype": "INT8",
+          "exponents": [
+            -8
+          ],
+          "bit_width": 8
+        }
+      ]
+    }
+  ],
+  "tensor_metadata": {
+    "sers": {
+      "dtype": "INT8",
+      "exponents": [
+        -4
+      ],
+      "bit_width": 8
+    },
+    "scalars": {
+      "dtype": "INT8",
+      "exponents": [
+        -6
+      ],
+      "bit_width": 8
+    },
+    "direct_log": {
+      "dtype": "INT8",
+      "exponents": [
+        -6
+      ],
+      "bit_width": 8
+    },
+    "delta_log": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.8/GlobalAveragePool_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.5/AveragePool_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.1/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "/scalar/scalar.3/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "/head.4/Gemm_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.9/Flatten_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "/scalar/scalar.1/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.4/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "/Concat_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "/head.1/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -6
+      ],
+      "bit_width": 8
+    },
+    "/Tanh_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.7/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "/head.3/Relu_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -4
+      ],
+      "bit_width": 8
+    },
+    "/spectral/spectral.2/AveragePool_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "PPQ_Variable_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "PPQ_Variable_1": {
+      "dtype": "INT8",
+      "exponents": [
+        -5
+      ],
+      "bit_width": 8
+    },
+    "Tanh_lut_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "model.scalar.2.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "model.head.4.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -12
+      ],
+      "bit_width": 32
+    },
+    "model.head.2.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -14
+      ],
+      "bit_width": 32
+    },
+    "model.scalar.2.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -13
+      ],
+      "bit_width": 32
+    },
+    "model.direct.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -13
+      ],
+      "bit_width": 32
+    },
+    "model.spectral.0.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -13
+      ],
+      "bit_width": 32
+    },
+    "model.spectral.0.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "model.scalar.0.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "model.head.0.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -13
+      ],
+      "bit_width": 32
+    },
+    "model.direct.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "model.head.2.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "/Constant_output_0": {
+      "dtype": "INT8",
+      "exponents": [
+        -7
+      ],
+      "bit_width": 8
+    },
+    "model.head.4.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "model.spectral.6.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "model.spectral.6.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -16
+      ],
+      "bit_width": 32
+    },
+    "model.scalar.0.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -13
+      ],
+      "bit_width": 32
+    },
+    "model.spectral.3.bias": {
+      "dtype": "INT32",
+      "exponents": [
+        -14
+      ],
+      "bit_width": 32
+    },
+    "model.spectral.3.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -9
+      ],
+      "bit_width": 8
+    },
+    "model.head.0.weight": {
+      "dtype": "INT8",
+      "exponents": [
+        -8
+      ],
+      "bit_width": 8
+    },
+    "PPQ_Variable_2": {
+      "dtype": "FLOAT",
+      "exponents": [
+        0
+      ],
+      "bit_width": 32
+    },
+    "PPQ_Variable_3": {
+      "dtype": "INT8",
+      "exponents": [
+        0
+      ],
+      "bit_width": 8
+    }
+  },
+  "onnx_nodes": [
+    {
+      "name": "/spectral/spectral.0/Conv",
+      "op": "Conv",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.1/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.2/AveragePool",
+      "op": "AveragePool",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.3/Conv",
+      "op": "Conv",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.4/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.5/AveragePool",
+      "op": "AveragePool",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.6/Conv",
+      "op": "Conv",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.7/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.8/GlobalAveragePool",
+      "op": "GlobalAveragePool",
+      "group": 1
+    },
+    {
+      "name": "/spectral/spectral.9/Flatten",
+      "op": "Flatten",
+      "group": 1
+    },
+    {
+      "name": "/scalar/scalar.0/Gemm",
+      "op": "Gemm",
+      "group": 1
+    },
+    {
+      "name": "/scalar/scalar.1/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/scalar/scalar.2/Gemm",
+      "op": "Gemm",
+      "group": 1
+    },
+    {
+      "name": "/scalar/scalar.3/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/Concat",
+      "op": "Concat",
+      "group": 1
+    },
+    {
+      "name": "/head.0/Gemm",
+      "op": "Gemm",
+      "group": 1
+    },
+    {
+      "name": "/head.1/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/head.2/Gemm",
+      "op": "Gemm",
+      "group": 1
+    },
+    {
+      "name": "/head.3/Relu",
+      "op": "Relu",
+      "group": 1
+    },
+    {
+      "name": "/head.4/Gemm",
+      "op": "Gemm",
+      "group": 1
+    },
+    {
+      "name": "/Tanh",
+      "op": "Tanh",
+      "group": 1
+    },
+    {
+      "name": "/Constant",
+      "op": "Constant",
+      "group": 1
+    },
+    {
+      "name": "/Mul",
+      "op": "Mul",
+      "group": 1
+    },
+    {
+      "name": "/direct/Gemm",
+      "op": "Gemm",
+      "group": 1
+    }
+  ],
+  "audited_operators": [
+    {
+      "name": "/spectral/spectral.0/Conv",
+      "type": "Conv",
+      "input_exponent": -4,
+      "weight_exponent": -9,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/scalar/scalar.0/Gemm",
+      "type": "Gemm",
+      "input_exponent": -6,
+      "weight_exponent": -7,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/scalar/scalar.2/Gemm",
+      "type": "Gemm",
+      "input_exponent": -5,
+      "weight_exponent": -8,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/spectral/spectral.3/Conv",
+      "type": "Conv",
+      "input_exponent": -5,
+      "weight_exponent": -9,
+      "output_exponent": -7,
+      "margin": 7
+    },
+    {
+      "name": "/spectral/spectral.6/Conv",
+      "type": "Conv",
+      "input_exponent": -7,
+      "weight_exponent": -9,
+      "output_exponent": -8,
+      "margin": 8
+    },
+    {
+      "name": "/head.0/Gemm",
+      "type": "Gemm",
+      "input_exponent": -5,
+      "weight_exponent": -8,
+      "output_exponent": -6,
+      "margin": 7
+    },
+    {
+      "name": "/head.2/Gemm",
+      "type": "Gemm",
+      "input_exponent": -6,
+      "weight_exponent": -8,
+      "output_exponent": -4,
+      "margin": 10
+    },
+    {
+      "name": "/head.4/Gemm",
+      "type": "Gemm",
+      "input_exponent": -4,
+      "weight_exponent": -8,
+      "output_exponent": -5,
+      "margin": 7
+    },
+    {
+      "name": "/direct/Gemm",
+      "type": "Gemm",
+      "input_exponent": -4,
+      "weight_exponent": -9,
+      "output_exponent": -6,
+      "margin": 7
+    },
+    {
+      "name": "/Mul",
+      "type": "Mul",
+      "input_exponent": -7,
+      "weight_exponent": -7,
+      "output_exponent": -8,
+      "margin": 6
+    }
+  ],
+  "depthwise_or_grouped_conv_occurrences": 0,
+  "int16_resize_occurrences": 0,
+  "all_resize_occurrences": 0,
+  "minimum_operator_margin": 6,
+  "coarsening_repairs": [],
+  "known_issue_sources": [
+    "https://github.com/espressif/esp-dl/issues/341",
+    "https://github.com/espressif/esp-dl/issues/337",
+    "https://github.com/espressif/esp-dl/issues/343",
+    "https://github.com/espressif/esp-dl/issues/287"
+  ],
+  "deployment_ready": false,
+  "limitations": "Hazard-specific operator absence audit only, not complete ISO14971 compliance; physical TP-ML-02 remains a release gate."
+}

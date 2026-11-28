@@ -1,0 +1,15 @@
+[package]
+name = "optics-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[dependencies]
+optics-core = { path = "../optics-core" }
+forward-engine = { path = "../forward-engine" }
+clap = { version = "4", features = ["derive"] }
+serde_json.workspace = true
+csv = "1"
+
+[dev-dependencies]
+zip = { version = "2", default-features = false, features = ["deflate"] }
+roxmltree = "0.20"

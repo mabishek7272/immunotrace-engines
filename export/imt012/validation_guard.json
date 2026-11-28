@@ -1,0 +1,5 @@
+{
+  "all_four_validation_guards_pass": true,
+  "test_sets_opened": false,
+  "zero_gate_policy": "exact Rust baseline outside quantized graph"
+}

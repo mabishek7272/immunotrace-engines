@@ -1,0 +1,14 @@
+[package]
+name = "forward-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[dependencies]
+optics-core = { path = "../optics-core", features = ["serde"] }
+rayon = "1.10"
+rand = "0.8"
+rand_chacha = "0.3"
+rand_distr = "0.4"
+serde.workspace = true
+serde_json.workspace = true
+csv = "1"

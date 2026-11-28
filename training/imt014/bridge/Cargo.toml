@@ -1,0 +1,11 @@
+[package]
+name = "imt014-readonly-verify"
+version = "0.1.0"
+edition = "2021"
+[workspace]
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+optics-core = { path = "../../../crates/optics-core" }
+immunotrace-features014 = { path = "../../../crates/immunotrace-features014" }
+libm = "0.2"

@@ -1,0 +1,11 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+host/build/
+host/cmake_syntax/
+host/syntax-build/
+host/rust-target/
+host/rust-riscv-target/
+host/pytest-cache/
+host/policy_test

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "tests_scored": false,
+  "protected_files_unchanged": 276,
+  "sealed_test_files_unchanged": 4,
+  "same_sha256": "fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3",
+  "dual_output_partition": {
+    "residual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "direct": [
+      5,
+      6,
+      8,
+      9
+    ]
+  }
+}

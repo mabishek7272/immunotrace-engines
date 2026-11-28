@@ -1,0 +1,3 @@
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+C ABI smoke passed; workspace=77416 input=37120 output=464 telemetry=40

@@ -1,0 +1,10 @@
+{
+  "python": "3.12.13",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "torch": "2.7.1",
+  "numpy": "2.2.6",
+  "mps_available": true,
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "host_cpu": "Apple M5 Max",
+  "memory_bytes": 38654705664
+}

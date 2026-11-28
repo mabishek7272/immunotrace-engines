@@ -1,0 +1,26 @@
+{
+  "seed": 20261127,
+  "rounding": "ROUND_HALF_UP",
+  "bits": 8,
+  "symmetric": true,
+  "power_of_two": true,
+  "activation_exponents": {
+    "sers": -2,
+    "scalars": -3,
+    "spectral.0": -3,
+    "spectral.3": -6,
+    "spectral.6": -8,
+    "scalar.0": -4,
+    "scalar.2": -4,
+    "head.0": -4,
+    "head.2": -3,
+    "head.4": -4,
+    "tac": -6,
+    "delta_log": -8,
+    "tac_log": -6
+  },
+  "observer_rows": 2048,
+  "observer_split": "CALIBRATION from TRAIN distribution",
+  "weights": "fixed TRAIN-time per-tensor exponents; STE weights and activations",
+  "export": "ESP-PPQ recalibrates fused graph tensors"
+}

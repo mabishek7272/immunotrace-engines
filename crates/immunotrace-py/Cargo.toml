@@ -1,0 +1,20 @@
+[package]
+name = "immunotrace-py"
+version = "0.1.0"
+edition = "2021"
+[lib]
+name = "_native"
+crate-type = ["cdylib", "rlib"]
+[features]
+extension-module = ["pyo3/extension-module"]
+[dependencies]
+pyo3 = { version = "0.25", features = ["abi3-py312"] }
+serde_json = "1"
+optics-core = { path = "../optics-core" }
+forward-engine = { path = "../forward-engine" }
+numpy = "0.25"
+rand = "0.8"
+rand_chacha = "0.3"
+rand_distr = "0.4"
+rayon = "1.10"
+immunotrace-features = { path = "../immunotrace-features" }

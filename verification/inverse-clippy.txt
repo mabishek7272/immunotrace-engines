@@ -1,0 +1,4 @@
+    Checking optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+    Checking forward-engine v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/forward-engine)
+    Checking optics-cli v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s

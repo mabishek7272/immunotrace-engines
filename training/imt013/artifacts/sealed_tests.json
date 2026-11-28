@@ -1,0 +1,6 @@
+{
+  "training/imt013/artifacts/TEST_ID_A.npz": "db5fa160490306462a2e935450b52592698a7139c3d721afdff733fa18d6e195",
+  "training/imt013/artifacts/TEST_ID_B.npz": "7a25a85e2b892dbe7c32ddd0405208c1c677cb5b9291dee652c11af440f808b4",
+  "training/imt013/artifacts/TEST_NOISE_A.npz": "3b31d15c341c5538a9a81bbf811ba914057acbbf7941f4cb77b38235662884d7",
+  "training/imt013/artifacts/TEST_NOISE_B.npz": "067b2eb1fcd83fbda796e3dcbb1c94b4c6febe61961b634557b8fd522f5202c8"
+}

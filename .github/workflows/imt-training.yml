@@ -1,0 +1,18 @@
+name: IMT hybrid smoke
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: astral-sh/setup-uv@v6
+      - run: cargo test --workspace
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: |
+          uv venv --python 3.12 training/.venv
+          uv pip install --python training/.venv/bin/python maturin==1.9.6 pytest==8.4.1 numpy==2.2.6 torch==2.7.1 onnx==1.18.0 onnxruntime==1.22.0
+          cd training
+          VIRTUAL_ENV="$PWD/.venv" .venv/bin/maturin develop --release
+          .venv/bin/python -m pytest tests -q
+# Source registry/DOCX data must accompany checkout; absent curated inputs fail build.

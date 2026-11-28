@@ -1,0 +1,14 @@
+{
+  "vectors": 8,
+  "input_lsb_difference": 0,
+  "output_bit_difference": 0,
+  "direct_scatter_indices": [
+    5,
+    6,
+    8,
+    9
+  ],
+  "canonical_baseline_log_f32": 22,
+  "test_sets_opened": false,
+  "physical_device_execution": false
+}

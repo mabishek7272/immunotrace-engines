@@ -1,0 +1,1 @@
+{"authorized": true, "seed": 20261127, "binary_sha256": "b59cc834525a86de94b9f096698ff6b6661a8e94a88dbb7c01fca038515ffe29", "variants": ["baseline", "fp32_gated", "raw_int8", "selected_int8"], "spectra": 48000, "test_scoring_once": true}

@@ -1,0 +1,9 @@
+SOUP-05 PASS 18 FlatBuffer nodes, minimum margin 6
+scored VAL_ID A 2400
+scored VAL_ID B 2400
+scored VAL_NOISE A 2400
+scored VAL_NOISE B 2400
+scored TEST_ID A 12000
+scored TEST_ID B 12000
+scored TEST_NOISE A 12000
+scored TEST_NOISE B 12000

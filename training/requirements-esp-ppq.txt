@@ -1,0 +1,4 @@
+esp-ppq @ git+https://github.com/espressif/esp-ppq.git@989816732093e080674e2a611bfe44a8ca0dc917
+torch==2.7.1
+torchvision==0.22.1
+torchaudio==2.7.1

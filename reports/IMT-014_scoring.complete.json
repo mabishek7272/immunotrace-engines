@@ -1,0 +1,15 @@
+{
+  "tests_scored": true,
+  "test_spectra": 48000,
+  "validation_spectra": 9600,
+  "seconds": 27.51508300000569,
+  "prior_hashes_unchanged": 276,
+  "test_hashes_unchanged": 4,
+  "binary_sha256": "fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3",
+  "same_masks_fp32_and_int8": {
+    "A": 1817732,
+    "B": 1813641
+  },
+  "tac_quality_bit": 0,
+  "physical_hil_run": false
+}

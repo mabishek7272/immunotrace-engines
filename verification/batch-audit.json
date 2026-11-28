@@ -1,0 +1,57 @@
+{
+  "spectra": 1000,
+  "shapes_valid": true,
+  "cohorts": [
+    {
+      "phenotype": "ACUTE_GOUT_URATE_PARADOX",
+      "count": 62
+    },
+    {
+      "phenotype": "EXOGENOUS_CONFOUNDER_OR_RX",
+      "count": 102
+    },
+    {
+      "phenotype": "HEALTHY_HOMEOSTATIC",
+      "count": 250
+    },
+    {
+      "phenotype": "IBD_XENOBIOTIC_TRIGGER",
+      "count": 114
+    },
+    {
+      "phenotype": "MASLD_METABOLIC_LIVER",
+      "count": 54
+    },
+    {
+      "phenotype": "PCOS_INSULIN_RESISTANT",
+      "count": 142
+    },
+    {
+      "phenotype": "PCOS_LEAN_REACTIVE_HYPO",
+      "count": 46
+    },
+    {
+      "phenotype": "RA_CRP_NORM_MMP3_ACTIVE",
+      "count": 60
+    },
+    {
+      "phenotype": "RA_PRODROMAL_FLARE",
+      "count": 118
+    },
+    {
+      "phenotype": "SLE_CRP_PARADOX_FLARE",
+      "count": 52
+    }
+  ],
+  "timepoints": [
+    {
+      "timepoint": "POST_MEAL_90M",
+      "count": 500
+    },
+    {
+      "timepoint": "PRE_MEAL",
+      "count": 500
+    }
+  ],
+  "qc_pass_percent": 81.1
+}

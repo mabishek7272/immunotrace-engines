@@ -1,0 +1,117 @@
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+   Compiling forward-engine v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/forward-engine)
+   Compiling optics-cli v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.24s
+     Running unittests src/lib.rs (target/debug/build/forward-engine/67464b012e578c3e/out/forward_engine-67464b012e578c3e)
+
+running 1 test
+test noise_tests::poisson_gaussian_moments ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/inverse.rs (target/debug/build/forward-engine/3a6ee58943e5550d/out/inverse-3a6ee58943e5550d)
+
+running 7 tests
+test trajectory_anchors_and_profiles ... ok
+test tac_is_unidentifiable ... ok
+test despike_and_invalid_inputs ... ok
+test rev_b_hb_deadband_precedes_scaling_and_gsh_subtraction ... ok
+test production_hill_caps_return_flagged_estimates ... ok
+test identifiable_round_trip_both_revisions ... ok
+test fresh_noiseless_population_with_supplied_calibration ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.35s
+
+     Running tests/physics.rs (target/debug/build/forward-engine/4bece7e05470ea80/out/physics-4bece7e05470ea80)
+
+running 13 tests
+test rejects_invalid_inputs ... ok
+test langmuir_bounds_and_midpoints ... ok
+test beer_lambert_linearity_all_channels ... ok
+test transmission_limits ... ok
+test kinetics_preserve_subject_baseline_and_requested_timepoints ... ok
+test typed_json_dimensions_fail_closed ... ok
+test lakowicz_primary_and_secondary_strictly_monotone ... ok
+test blank_and_reference_independent_of_target ... ok
+test hemolysis_and_volume_scaling ... ok
+test registry_matches_original_json_without_number_copies ... ok
+test water_fraction_is_buffer_dominated ... ok
+test zero_noise_is_exact_kernel ... ok
+test seed_and_thread_count_bitwise_reproducible ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+     Running tests/trd.rs (target/debug/build/forward-engine/d5267f09054afba7/out/trd-d5267f09054afba7)
+
+running 3 tests
+test kinetic_and_revision_invariants ... ok
+test source_reference_vectors_rev_a_and_b ... ok
+test fresh_pairs_and_thread_reproducibility ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+     Running unittests src/main.rs (target/debug/build/optics-cli/754446f6cd81a19b/out/optics_cli-754446f6cd81a19b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/export.rs (target/debug/build/optics-cli/9b7ff470f9934e81/out/export-9b7ff470f9934e81)
+
+running 4 tests
+test invalid_pair_count_fails_without_creating_output ... ok
+test canonical_revision_exports_are_not_fixtures ... ok
+test csv_export_full_width ... ok
+test jsonl_export_shapes_units_and_fixture_label ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.49s
+
+     Running tests/inversion_metrics.rs (target/debug/build/optics-cli/2a97cd96c5022163/out/inversion_metrics-2a97cd96c5022163)
+
+running 1 test
+test subset_statistics_and_empty_slots ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/workbook_parity.rs (target/debug/build/optics-cli/f0c91d5d9e6ef1ec/out/workbook_parity-f0c91d5d9e6ef1ec)
+
+running 2 tests
+test synthesized_population_matches_reference_qc_statistics ... ok
+test six_sheet_reference_parity ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.87s
+
+     Running unittests src/lib.rs (target/debug/build/optics-core/779ddad55402c4af/out/optics_core-779ddad55402c4af)
+
+running 2 tests
+test preprocess::stability_tests::hill_floor_cap_and_monotonicity ... ok
+test preprocess::stability_tests::hb_detection_uncertainty_matches_linear_estimator ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/allocations.rs (target/debug/build/optics-core/f69f7e43579fb468/out/allocations-f69f7e43579fb468)
+
+running 1 test
+test preprocess_and_cache_construction_allocate_nothing ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ffi.rs (target/debug/build/optics-core/39db20f713a9f9e2/out/ffi-39db20f713a9f9e2)
+
+running 1 test
+test ffi_matches_safe_api_and_checks_null ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests forward_engine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests optics_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

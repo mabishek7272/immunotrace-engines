@@ -1,0 +1,107 @@
+[
+  {
+    "analyte_index": 0,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 1,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 2,
+    "gate": 0.25,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 3,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 4,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 5,
+    "gate": 1.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 7,
+    "gate": 0.75,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 8,
+    "gate": 1.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 9,
+    "gate": 1.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 10,
+    "gate": 1.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 11,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 12,
+    "gate": 0.5,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 13,
+    "gate": 0.75,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 14,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 15,
+    "gate": 0.5,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 16,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 17,
+    "gate": 0.75,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 18,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 19,
+    "gate": 0.75,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 20,
+    "gate": 0.75,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  },
+  {
+    "analyte_index": 21,
+    "gate": 0.0,
+    "guard": "MAPE, MAE and MSE no worse than baseline on each revision and both validations"
+  }
+]

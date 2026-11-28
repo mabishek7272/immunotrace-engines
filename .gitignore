@@ -1,0 +1,7 @@
+/target/
+/verification/**/*.jsonl
+/verification/**/*.csv
+.DS_Store
+.ruff_cache/
+*.pyc
+.env

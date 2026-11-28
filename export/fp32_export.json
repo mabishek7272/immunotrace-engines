@@ -1,0 +1,68 @@
+{
+  "residual": {
+    "parameters": 118477,
+    "onnx_bytes": 477650,
+    "max_abs_parity_1000": 5.960464477539062e-07,
+    "ops": [
+      "Add",
+      "AveragePool",
+      "Concat",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "GlobalAveragePool",
+      "Relu"
+    ],
+    "checkpoint_step": 19000,
+    "input_names": [
+      "sers",
+      "scalars",
+      "baseline_log"
+    ],
+    "sha256": "b9180066226e9688cdb98abc4b167b49c9d50882c888d575ad924aa0fcd75043",
+    "macs_per_sample": 708800,
+    "activation_ram_estimate_bytes": 41584,
+    "activation_estimate_includes_runtime_scratch": false,
+    "all_float_activation_arena_upper_estimate_bytes": 79724,
+    "naive_float_im2col_scratch_estimate_bytes": 46080,
+    "adapter_buffer_bytes": 19056,
+    "quantized_input_buffer_bytes": 4784,
+    "adapter_stack_reserve_estimate_bytes": 49152,
+    "conservative_model_ram_estimate_bytes": 198796,
+    "estimated_256KiB_gate": true,
+    "ram_estimate_is_device_measurement": false,
+    "esp_dl_operator_allowlist_pass": true
+  },
+  "direct": {
+    "parameters": 118477,
+    "onnx_bytes": 477561,
+    "max_abs_parity_1000": 1.6689300537109375e-06,
+    "ops": [
+      "AveragePool",
+      "Concat",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "GlobalAveragePool",
+      "Relu"
+    ],
+    "checkpoint_step": 20000,
+    "input_names": [
+      "sers",
+      "scalars"
+    ],
+    "sha256": "875eb1cf1edc6a9c08dfc647f75b6e54618b6845eb452557a3e212f5e8a1d989",
+    "macs_per_sample": 708800,
+    "activation_ram_estimate_bytes": 41584,
+    "activation_estimate_includes_runtime_scratch": false,
+    "all_float_activation_arena_upper_estimate_bytes": 79556,
+    "naive_float_im2col_scratch_estimate_bytes": 46080,
+    "adapter_buffer_bytes": 19056,
+    "quantized_input_buffer_bytes": 4784,
+    "adapter_stack_reserve_estimate_bytes": 49152,
+    "conservative_model_ram_estimate_bytes": 198628,
+    "estimated_256KiB_gate": true,
+    "ram_estimate_is_device_measurement": false,
+    "esp_dl_operator_allowlist_pass": true
+  }
+}

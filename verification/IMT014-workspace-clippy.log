@@ -1,0 +1,10 @@
+    Blocking waiting for file lock on build directory
+   Compiling forward-engine v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/forward-engine)
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+    Checking immunotrace-features v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features)
+    Checking immunotrace-features013 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features013)
+    Checking immunotrace-features014 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features014)
+    Checking immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Checking immunotrace-py v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-py)
+    Checking optics-cli v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.43s

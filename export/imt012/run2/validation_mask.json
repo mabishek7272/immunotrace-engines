@@ -1,0 +1,27 @@
+{
+  "int8_gate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "guard": "MAPE, MAE, MSE across VAL_ID/VAL_NOISE and both revisions; masked outputs use exact Rust baseline",
+  "test_scoring": false
+}

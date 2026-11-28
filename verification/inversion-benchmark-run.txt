@@ -1,0 +1,19 @@
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+   Compiling forward-engine v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/forward-engine)
+   Compiling optics-cli v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-cli)
+    Finished `release` profile [optimized] target(s) in 4.28s
+     Running `target/release/examples/inversion_benchmark`
+[
+  {
+    "failed": 0,
+    "max_ms": 0.5518329999999999,
+    "mean_ms": 0.11622083183333351,
+    "rev": "A"
+  },
+  {
+    "failed": 0,
+    "max_ms": 0.162333,
+    "mean_ms": 0.11763378733333225,
+    "rev": "B"
+  }
+]

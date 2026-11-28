@@ -1,0 +1,1 @@
+PASS: 10 golden vectors; raw core->Rust inputs 0 LSB; policy 0 output bits; f32 reconstruction, aligned names, half ties, TAC NaN/flags, 520-byte rejection gate

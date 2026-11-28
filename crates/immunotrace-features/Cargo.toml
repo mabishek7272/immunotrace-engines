@@ -1,0 +1,7 @@
+[package]
+name = "immunotrace-features"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+optics-core = { path = "../optics-core" }
+libm = "0.2"

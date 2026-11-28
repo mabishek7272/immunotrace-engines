@@ -1,0 +1,15 @@
+[package]
+name = "imt014-hil-runtime"
+version = "0.1.0"
+edition = "2021"
+[workspace]
+[lib]
+crate-type = ["staticlib"]
+[dependencies]
+optics-core = { path = "../../../crates/optics-core", features = ["ffi"] }
+immunotrace-features014 = { path = "../../../crates/immunotrace-features014" }
+libm = "0.2"
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1

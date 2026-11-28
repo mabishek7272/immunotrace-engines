@@ -1,0 +1,38 @@
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[22:26:26] ConvTranspose Decomposition Pass Running ... Finished.
+[22:26:26] PPQ Quantization Fusion Pass Running ...       Finished.
+[22:26:26] PPQ Quantize Simplify Pass Running ...         Finished.
+[22:26:26] PPQ Parameter Quantization Pass Running ...    Finished.
+[22:26:26] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/8 [00:00<?, ?it/s]Calibration Progress(Phase 1): 100%|██████████| 8/8 [00:00<00:00, 1508.27it/s]
+Calibration Progress(Phase 2):   0%|          | 0/8 [00:00<?, ?it/s]Calibration Progress(Phase 2): 100%|██████████| 8/8 [00:00<00:00, 2312.98it/s]
+Finished.
+[22:26:26] PPQ Quantization Alignment Pass Running ...    Finished.
+[22:26:26] PPQ Passive Parameter Quantization Running ... Finished.
+[22:26:26] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [3]
+Num of Quantized Op:          [3]
+Num of Variable:              [8]
+Num of Quantized Var:         [8]
+------- Quantization Snapshot ------
+Num of Quant Config:          [10]
+ACTIVATED:                    [5]
+OVERLAPPED:                   [3]
+PASSIVE:                      [2]
+Network Quantization Finished.
+Analysing Graphwise Quantization Error(Phrase 1)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 1):: 100%|██████████| 8/8 [00:00<00:00, 787.22it/s]
+Analysing Graphwise Quantization Error(Phrase 2)::   0%|          | 0/8 [00:00<?, ?it/s]Analysing Graphwise Quantization Error(Phrase 2):: 100%|██████████| 8/8 [00:00<00:00, 691.44it/s]
+Layer    | NOISE:SIGNAL POWER RATIO 
+/2/Gemm: | ████████████████████ | 0.404%
+/0/Gemm: |                      | 0.007%
+Analysing Layerwise quantization error::   0%|          | 0/2 [00:00<?, ?it/s]Analysing Layerwise quantization error:: 100%|██████████| 2/2 [00:00<00:00, 785.23it/s]
+Layer    | NOISE:SIGNAL POWER RATIO 
+/0/Gemm: | ███████████████████  | 0.000%
+/2/Gemm: |                      | 0.000%

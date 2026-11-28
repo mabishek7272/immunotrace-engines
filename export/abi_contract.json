@@ -1,0 +1,25 @@
+{
+  "abi_header_sha256": "266ec5ffc108db59207cae28539ed70fe7f4165270b59c874b83a1a144ce5109",
+  "model_inputs": {
+    "sers": [
+      1,
+      18,
+      256
+    ],
+    "scalars": [
+      1,
+      135
+    ],
+    "baseline_log": [
+      1,
+      21
+    ]
+  },
+  "baseline_units": "log1p(native ISF / healthy ISF range width)",
+  "scaling_file": "training/artifacts/scaling.npz",
+  "revision_mapping": {
+    "A": 0,
+    "B": 1
+  },
+  "physical_device_verified": false
+}

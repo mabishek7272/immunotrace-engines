@@ -1,0 +1,12 @@
+{
+  "seed": 20261125,
+  "device": "mps",
+  "steps": 5000,
+  "budget_steps": 5000,
+  "seconds": 447.2322143749989,
+  "noise_mixture": 0.5,
+  "supervised_batch": 128,
+  "physics_batch": 8,
+  "validation": "joint VAL_ID/VAL_NOISE, both revs",
+  "tests_scored": false
+}

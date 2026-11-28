@@ -1,0 +1,15 @@
+{
+  "seeds": {
+    "TRAIN": 7881299368159496,
+    "CALIBRATION": 8162774344870152,
+    "VAL_ID": 8444249321580808,
+    "VAL_NOISE": 8725724298291464,
+    "TEST_ID": 9007199275002120,
+    "TEST_NOISE": 9288674251712776
+  },
+  "unit": "seed namespace + chunk + subject pair",
+  "training_noise_mixture": 0.5,
+  "test_scoring": "FORBIDDEN at steps 1-5",
+  "fixture_calibration": false,
+  "master_seed": 20261128
+}

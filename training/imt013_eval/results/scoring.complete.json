@@ -1,0 +1,11 @@
+{
+  "tests_scored": true,
+  "spectra": 48000,
+  "seconds": 33.90261016698787,
+  "seed": 20261127,
+  "unchanged_prior_files": 174,
+  "frozen_imt013_hashes_unchanged": 79,
+  "binary_sha256": "b59cc834525a86de94b9f096698ff6b6661a8e94a88dbb7c01fca038515ffe29",
+  "test_source_hashes_unchanged": true,
+  "scope": "host frozen-configuration execution and exact Rust C-ABI adapter; not physical ESP32-S3"
+}

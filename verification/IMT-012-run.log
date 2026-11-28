@@ -1,0 +1,266 @@
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[23:37:51] ConvTranspose Decomposition Pass Running ... Finished.
+[23:37:51] PPQ Quantization Fusion Pass Running ...       Finished.
+[23:37:51] PPQ Quantize Simplify Pass Running ...         Finished.
+[23:37:51] PPQ Parameter Quantization Pass Running ...    Finished.
+[23:37:51] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 1):   6%|▋         | 129/2048 [00:00<00:01, 1289.72it/s]Calibration Progress(Phase 1):  13%|█▎        | 265/2048 [00:00<00:01, 1326.48it/s]Calibration Progress(Phase 1):  20%|█▉        | 401/2048 [00:00<00:01, 1337.59it/s]Calibration Progress(Phase 1):  26%|██▌       | 537/2048 [00:00<00:01, 1344.81it/s]Calibration Progress(Phase 1):  33%|███▎      | 672/2048 [00:00<00:01, 1344.83it/s]Calibration Progress(Phase 1):  39%|███▉      | 808/2048 [00:00<00:00, 1349.79it/s]Calibration Progress(Phase 1):  46%|████▌     | 945/2048 [00:00<00:00, 1354.63it/s]Calibration Progress(Phase 1):  53%|█████▎    | 1082/2048 [00:00<00:00, 1357.48it/s]Calibration Progress(Phase 1):  59%|█████▉    | 1218/2048 [00:00<00:00, 1235.54it/s]Calibration Progress(Phase 1):  66%|██████▌   | 1355/2048 [00:01<00:00, 1273.78it/s]Calibration Progress(Phase 1):  73%|███████▎  | 1486/2048 [00:01<00:00, 1282.77it/s]Calibration Progress(Phase 1):  79%|███████▉  | 1625/2048 [00:01<00:00, 1312.95it/s]Calibration Progress(Phase 1):  86%|████████▌ | 1765/2048 [00:01<00:00, 1336.11it/s]Calibration Progress(Phase 1):  93%|█████████▎| 1905/2048 [00:01<00:00, 1353.42it/s]Calibration Progress(Phase 1): 100%|█████████▉| 2044/2048 [00:01<00:00, 1364.20it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:01<00:00, 1330.12it/s]
+Calibration Progress(Phase 2):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 2):   5%|▌         | 106/2048 [00:00<00:01, 1058.59it/s]Calibration Progress(Phase 2):  10%|█         | 214/2048 [00:00<00:01, 1066.33it/s]Calibration Progress(Phase 2):  16%|█▌        | 321/2048 [00:00<00:01, 1066.85it/s]Calibration Progress(Phase 2):  21%|██        | 428/2048 [00:00<00:01, 1067.70it/s]Calibration Progress(Phase 2):  26%|██▌       | 535/2048 [00:00<00:01, 1068.37it/s]Calibration Progress(Phase 2):  31%|███▏      | 642/2048 [00:00<00:01, 1067.96it/s]Calibration Progress(Phase 2):  37%|███▋      | 749/2048 [00:00<00:01, 1066.87it/s]Calibration Progress(Phase 2):  42%|████▏     | 856/2048 [00:00<00:01, 1067.58it/s]Calibration Progress(Phase 2):  47%|████▋     | 963/2048 [00:00<00:01, 1067.27it/s]Calibration Progress(Phase 2):  52%|█████▏    | 1071/2048 [00:01<00:00, 1068.43it/s]Calibration Progress(Phase 2):  58%|█████▊    | 1179/2048 [00:01<00:00, 1069.32it/s]Calibration Progress(Phase 2):  63%|██████▎   | 1286/2048 [00:01<00:00, 1069.18it/s]Calibration Progress(Phase 2):  68%|██████▊   | 1393/2048 [00:01<00:00, 1069.02it/s]Calibration Progress(Phase 2):  73%|███████▎  | 1500/2048 [00:01<00:00, 1068.93it/s]Calibration Progress(Phase 2):  78%|███████▊  | 1607/2048 [00:01<00:00, 1069.17it/s]Calibration Progress(Phase 2):  84%|████████▎ | 1714/2048 [00:01<00:00, 1068.99it/s]Calibration Progress(Phase 2):  89%|████████▉ | 1822/2048 [00:01<00:00, 1069.51it/s]Calibration Progress(Phase 2):  94%|█████████▍| 1929/2048 [00:01<00:00, 1069.16it/s]Calibration Progress(Phase 2):  99%|█████████▉| 2037/2048 [00:01<00:00, 1069.55it/s]Calibration Progress(Phase 2): 100%|██████████| 2048/2048 [00:01<00:00, 1068.37it/s]
+Finished.
+[23:37:55] PPQ Quantization Alignment Pass Running ...    Finished.
+[23:37:55] PPQ Passive Parameter Quantization Running ... Finished.
+[23:37:55] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [24]
+Num of Quantized Op:          [24]
+Num of Variable:              [45]
+Num of Quantized Var:         [45]
+------- Quantization Snapshot ------
+Num of Quant Config:          [68]
+ACTIVATED:                    [25]
+OVERLAPPED:                   [28]
+PASSIVE:                      [15]
+Network Quantization Finished.
+[38;5;2m[INFO][ESPDL][2026-11-25 23:37:55]:  [mskip not QuantableOperation
+{'seed': 20261125, 'python_hash_seed': 20261125, 'configuration_id_seed': 20261125, 'profiles': {'sers': {'exponent': -4, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'scalars': {'exponent': -6, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'baseline_log': {'exponent': -5, 'offset': 0.0, 'qmin': -128, 'qmax': 127}}, 'operator_exponent_audit': [{'name': '/spectral/spectral.0/Conv', 'type': 'Conv', 'input_exponent': -4, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 7}, {'name': '/scalar/scalar.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -8, 'output_exponent': -5, 'margin': 9}, {'name': '/Mul_1', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -5, 'output_exponent': -5, 'margin': 6}, {'name': '/scalar/scalar.2/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 8}, {'name': '/spectral/spectral.3/Conv', 'type': 'Conv', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 7}, {'name': '/spectral/spectral.6/Conv', 'type': 'Conv', 'input_exponent': -8, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 9}, {'name': '/head/head.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 9}, {'name': '/head/head.2/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -5, 'margin': 10}, {'name': '/head/head.4/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -8, 'output_exponent': -6, 'margin': 7}, {'name': '/Mul_2', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -6, 'output_exponent': -5, 'margin': 7}], 'coarsening_repairs': [], 'bytes': 139584, 'sha256': '4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d', 'calibration_scalar_min': -10.0, 'calibration_scalar_max': 10.0, 'tests_scored': False}
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[23:37:57] ConvTranspose Decomposition Pass Running ... Finished.
+[23:37:57] PPQ Quantization Fusion Pass Running ...       Finished.
+[23:37:57] PPQ Quantize Simplify Pass Running ...         Finished.
+[23:37:57] PPQ Parameter Quantization Pass Running ...    Finished.
+[23:37:57] PPQ Runtime Calibration Pass Running ...       Calibration Progress(Phase 1):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 1):   6%|▋         | 132/2048 [00:00<00:01, 1312.94it/s]Calibration Progress(Phase 1):  13%|█▎        | 268/2048 [00:00<00:01, 1338.53it/s]Calibration Progress(Phase 1):  20%|█▉        | 403/2048 [00:00<00:01, 1341.17it/s]Calibration Progress(Phase 1):  26%|██▋       | 539/2048 [00:00<00:01, 1347.56it/s]Calibration Progress(Phase 1):  33%|███▎      | 676/2048 [00:00<00:01, 1355.41it/s]Calibration Progress(Phase 1):  40%|███▉      | 813/2048 [00:00<00:00, 1358.50it/s]Calibration Progress(Phase 1):  46%|████▋     | 950/2048 [00:00<00:00, 1360.60it/s]Calibration Progress(Phase 1):  53%|█████▎    | 1087/2048 [00:00<00:00, 1360.93it/s]Calibration Progress(Phase 1):  60%|█████▉    | 1224/2048 [00:00<00:00, 1241.13it/s]Calibration Progress(Phase 1):  66%|██████▌   | 1354/2048 [00:01<00:00, 1257.74it/s]Calibration Progress(Phase 1):  73%|███████▎  | 1492/2048 [00:01<00:00, 1293.02it/s]Calibration Progress(Phase 1):  80%|███████▉  | 1631/2048 [00:01<00:00, 1320.12it/s]Calibration Progress(Phase 1):  86%|████████▋ | 1770/2048 [00:01<00:00, 1340.33it/s]Calibration Progress(Phase 1):  93%|█████████▎| 1909/2048 [00:01<00:00, 1352.61it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:01<00:00, 1362.29it/s]Calibration Progress(Phase 1): 100%|██████████| 2048/2048 [00:01<00:00, 1333.09it/s]
+Calibration Progress(Phase 2):   0%|          | 0/2048 [00:00<?, ?it/s]Calibration Progress(Phase 2):   5%|▌         | 106/2048 [00:00<00:01, 1056.42it/s]Calibration Progress(Phase 2):  10%|█         | 213/2048 [00:00<00:01, 1060.27it/s]Calibration Progress(Phase 2):  16%|█▌        | 320/2048 [00:00<00:01, 1061.97it/s]Calibration Progress(Phase 2):  21%|██        | 427/2048 [00:00<00:01, 1063.24it/s]Calibration Progress(Phase 2):  26%|██▌       | 534/2048 [00:00<00:01, 1061.70it/s]Calibration Progress(Phase 2):  31%|███▏      | 641/2048 [00:00<00:01, 1061.85it/s]Calibration Progress(Phase 2):  37%|███▋      | 748/2048 [00:00<00:01, 1062.73it/s]Calibration Progress(Phase 2):  42%|████▏     | 855/2048 [00:00<00:01, 1063.06it/s]Calibration Progress(Phase 2):  47%|████▋     | 962/2048 [00:00<00:01, 1064.07it/s]Calibration Progress(Phase 2):  52%|█████▏    | 1069/2048 [00:01<00:00, 1062.73it/s]Calibration Progress(Phase 2):  57%|█████▋    | 1176/2048 [00:01<00:00, 1058.65it/s]Calibration Progress(Phase 2):  63%|██████▎   | 1282/2048 [00:01<00:00, 1056.37it/s]Calibration Progress(Phase 2):  68%|██████▊   | 1388/2048 [00:01<00:00, 1055.20it/s]Calibration Progress(Phase 2):  73%|███████▎  | 1494/2048 [00:01<00:00, 1054.65it/s]Calibration Progress(Phase 2):  78%|███████▊  | 1600/2048 [00:01<00:00, 1054.21it/s]Calibration Progress(Phase 2):  83%|████████▎ | 1706/2048 [00:01<00:00, 1054.84it/s]Calibration Progress(Phase 2):  88%|████████▊ | 1812/2048 [00:01<00:00, 1054.77it/s]Calibration Progress(Phase 2):  94%|█████████▎| 1918/2048 [00:01<00:00, 1055.72it/s]Calibration Progress(Phase 2):  99%|█████████▉| 2024/2048 [00:01<00:00, 1055.53it/s]Calibration Progress(Phase 2): 100%|██████████| 2048/2048 [00:01<00:00, 1058.26it/s]
+Finished.
+[23:38:00] PPQ Quantization Alignment Pass Running ...    Finished.
+[23:38:00] PPQ Passive Parameter Quantization Running ... Finished.
+[23:38:00] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [24]
+Num of Quantized Op:          [24]
+Num of Variable:              [45]
+Num of Quantized Var:         [45]
+------- Quantization Snapshot ------
+Num of Quant Config:          [68]
+ACTIVATED:                    [25]
+OVERLAPPED:                   [28]
+PASSIVE:                      [15]
+Network Quantization Finished.
+[38;5;2m[INFO][ESPDL][2026-11-25 23:38:00]:  [mskip not QuantableOperation
+{'seed': 20261125, 'python_hash_seed': 20261125, 'configuration_id_seed': 20261125, 'profiles': {'sers': {'exponent': -4, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'scalars': {'exponent': -6, 'offset': 0.0, 'qmin': -128, 'qmax': 127}, 'baseline_log': {'exponent': -5, 'offset': 0.0, 'qmin': -128, 'qmax': 127}}, 'operator_exponent_audit': [{'name': '/spectral/spectral.0/Conv', 'type': 'Conv', 'input_exponent': -4, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 7}, {'name': '/scalar/scalar.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -8, 'output_exponent': -5, 'margin': 9}, {'name': '/Mul_1', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -5, 'output_exponent': -5, 'margin': 6}, {'name': '/scalar/scalar.2/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 8}, {'name': '/spectral/spectral.3/Conv', 'type': 'Conv', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 7}, {'name': '/spectral/spectral.6/Conv', 'type': 'Conv', 'input_exponent': -8, 'weight_exponent': -9, 'output_exponent': -8, 'margin': 9}, {'name': '/head/head.0/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -6, 'margin': 9}, {'name': '/head/head.2/Gemm', 'type': 'Gemm', 'input_exponent': -6, 'weight_exponent': -9, 'output_exponent': -5, 'margin': 10}, {'name': '/head/head.4/Gemm', 'type': 'Gemm', 'input_exponent': -5, 'weight_exponent': -8, 'output_exponent': -6, 'margin': 7}, {'name': '/Mul_2', 'type': 'Mul', 'input_exponent': -6, 'weight_exponent': -6, 'output_exponent': -5, 'margin': 7}], 'coarsening_repairs': [], 'bytes': 139584, 'sha256': '4a33e28390616dfbbc80b3c4e39f1a02d1233a2a8e5184dfc8ad321200f3d19d', 'calibration_scalar_min': -10.0, 'calibration_scalar_max': 10.0, 'tests_scored': False}
+   Compiling serde_core v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+   Compiling immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.95s
+     Running unittests src/lib.rs (target/debug/build/immunotrace-features012/885709940c89c934/out/immunotrace_features012-885709940c89c934)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parity.rs (target/debug/build/immunotrace-features012/9cd8c72cecbedd5b/out/parity-9cd8c72cecbedd5b)
+
+running 2 tests
+negative half steps -0.5/-1.5/-2.5 -> 0/-1/-2; 0 LSB
+test negative_half_steps ... ok
+8 exporter vectors: 0 LSB difference, NCL->NWC and all scalar/baseline inputs
+test exported_vectors_zero_lsb ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests immunotrace_features012
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.23s
+     Running unittests src/lib.rs (target/debug/build/forward-engine/3c8bc68b6ea0af57/out/forward_engine-3c8bc68b6ea0af57)
+
+running 1 test
+test noise_tests::poisson_gaussian_moments ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/inverse.rs (target/debug/build/forward-engine/e3327051299fa5e1/out/inverse-e3327051299fa5e1)
+
+running 7 tests
+test trajectory_anchors_and_profiles ... ok
+test tac_is_unidentifiable ... ok
+test despike_and_invalid_inputs ... ok
+test production_hill_caps_return_flagged_estimates ... ok
+test rev_b_hb_deadband_precedes_scaling_and_gsh_subtraction ... ok
+test identifiable_round_trip_both_revisions ... ok
+test fresh_noiseless_population_with_supplied_calibration ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
+
+     Running tests/physics.rs (target/debug/build/forward-engine/6e1cdb1fad4cc47c/out/physics-6e1cdb1fad4cc47c)
+
+running 13 tests
+test langmuir_bounds_and_midpoints ... ok
+test kinetics_preserve_subject_baseline_and_requested_timepoints ... ok
+test rejects_invalid_inputs ... ok
+test typed_json_dimensions_fail_closed ... ok
+test hemolysis_and_volume_scaling ... ok
+test blank_and_reference_independent_of_target ... ok
+test beer_lambert_linearity_all_channels ... ok
+test lakowicz_primary_and_secondary_strictly_monotone ... ok
+test transmission_limits ... ok
+test water_fraction_is_buffer_dominated ... ok
+test zero_noise_is_exact_kernel ... ok
+test registry_matches_original_json_without_number_copies ... ok
+test seed_and_thread_count_bitwise_reproducible ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+     Running tests/trd.rs (target/debug/build/forward-engine/ac7a172060a0558f/out/trd-ac7a172060a0558f)
+
+running 3 tests
+test kinetic_and_revision_invariants ... ok
+test source_reference_vectors_rev_a_and_b ... ok
+test fresh_pairs_and_thread_reproducibility ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+     Running unittests src/lib.rs (target/debug/build/immunotrace-features/22e959d0f7007900/out/immunotrace_features-22e959d0f7007900)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/layout.rs (target/debug/build/immunotrace-features/b085c191d27c5f4e/out/layout-b085c191d27c5f4e)
+
+running 2 tests
+test independent_model_layout ... ok
+test target_layout_and_rounding ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/build/immunotrace-features012/755bf629ea294dff/out/immunotrace_features012-755bf629ea294dff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parity.rs (target/debug/build/immunotrace-features012/ce64736ae54bdd44/out/parity-ce64736ae54bdd44)
+
+running 2 tests
+test negative_half_steps ... ok
+test exported_vectors_zero_lsb ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/debug/build/immunotrace-py/515d11f67cdfaac2/out/_native-515d11f67cdfaac2)
+
+running 2 tests
+test tests::revision_contract ... ok
+test tests::registry_contract ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/optics-cli/a5c021de73c0efe9/out/optics_cli-a5c021de73c0efe9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/export.rs (target/debug/build/optics-cli/7c4d6e1eb93022c3/out/export-7c4d6e1eb93022c3)
+
+running 4 tests
+test invalid_pair_count_fails_without_creating_output ... ok
+test canonical_revision_exports_are_not_fixtures ... ok
+test jsonl_export_shapes_units_and_fixture_label ... ok
+test csv_export_full_width ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+     Running tests/inversion_metrics.rs (target/debug/build/optics-cli/5e682987675474de/out/inversion_metrics-5e682987675474de)
+
+running 1 test
+test subset_statistics_and_empty_slots ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/workbook_parity.rs (target/debug/build/optics-cli/7c722a011637bf55/out/workbook_parity-7c722a011637bf55)
+
+running 2 tests
+test synthesized_population_matches_reference_qc_statistics ... ok
+test six_sheet_reference_parity ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.62s
+
+     Running unittests src/lib.rs (target/debug/build/optics-core/877d8d8a9e0a38b3/out/optics_core-877d8d8a9e0a38b3)
+
+running 2 tests
+test preprocess::stability_tests::hill_floor_cap_and_monotonicity ... ok
+test preprocess::stability_tests::hb_detection_uncertainty_matches_linear_estimator ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/allocations.rs (target/debug/build/optics-core/217d3ec8c8168ecc/out/allocations-217d3ec8c8168ecc)
+
+running 1 test
+test preprocess_and_cache_construction_allocate_nothing ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ffi.rs (target/debug/build/optics-core/b7d7d13b94d11d67/out/ffi-b7d7d13b94d11d67)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests forward_engine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests immunotrace_features
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests immunotrace_features012
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests _native
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests optics_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling forward-engine v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/forward-engine)
+   Compiling optics-core v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-core)
+    Checking immunotrace-features v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features)
+    Checking immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Checking immunotrace-py v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-py)
+    Checking optics-cli v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/optics-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.01s
+    Checking immunotrace-features012 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features012)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s

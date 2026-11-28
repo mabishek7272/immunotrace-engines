@@ -1,0 +1,10 @@
+[package]
+name = "imt012-readonly-eval"
+version = "0.1.0"
+edition = "2021"
+[workspace]
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+optics-core = { path = "../../../crates/optics-core" }
+immunotrace-features012 = { path = "../../../crates/immunotrace-features012" }

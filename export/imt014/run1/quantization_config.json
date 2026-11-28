@@ -1,0 +1,120 @@
+{
+  "seed": 20261128,
+  "python_hash_seed": 20261128,
+  "configuration_id_seed": 20261128,
+  "profiles": {
+    "sers": {
+      "exponent": -4,
+      "offset": 0.0,
+      "qmin": -128,
+      "qmax": 127
+    },
+    "scalars": {
+      "exponent": -6,
+      "offset": 0.0,
+      "qmin": -128,
+      "qmax": 127
+    },
+    "delta_log": {
+      "exponent": -8,
+      "offset": 0.0,
+      "qmin": -128,
+      "qmax": 127
+    },
+    "direct_log": {
+      "exponent": -6,
+      "offset": 0.0,
+      "qmin": -128,
+      "qmax": 127
+    }
+  },
+  "operator_exponent_audit": [
+    {
+      "name": "/spectral/spectral.0/Conv",
+      "type": "Conv",
+      "input_exponent": -4,
+      "weight_exponent": -9,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/scalar/scalar.0/Gemm",
+      "type": "Gemm",
+      "input_exponent": -6,
+      "weight_exponent": -7,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/scalar/scalar.2/Gemm",
+      "type": "Gemm",
+      "input_exponent": -5,
+      "weight_exponent": -8,
+      "output_exponent": -5,
+      "margin": 8
+    },
+    {
+      "name": "/spectral/spectral.3/Conv",
+      "type": "Conv",
+      "input_exponent": -5,
+      "weight_exponent": -9,
+      "output_exponent": -7,
+      "margin": 7
+    },
+    {
+      "name": "/spectral/spectral.6/Conv",
+      "type": "Conv",
+      "input_exponent": -7,
+      "weight_exponent": -9,
+      "output_exponent": -8,
+      "margin": 8
+    },
+    {
+      "name": "/head.0/Gemm",
+      "type": "Gemm",
+      "input_exponent": -5,
+      "weight_exponent": -8,
+      "output_exponent": -6,
+      "margin": 7
+    },
+    {
+      "name": "/head.2/Gemm",
+      "type": "Gemm",
+      "input_exponent": -6,
+      "weight_exponent": -8,
+      "output_exponent": -4,
+      "margin": 10
+    },
+    {
+      "name": "/head.4/Gemm",
+      "type": "Gemm",
+      "input_exponent": -4,
+      "weight_exponent": -8,
+      "output_exponent": -5,
+      "margin": 7
+    },
+    {
+      "name": "/direct/Gemm",
+      "type": "Gemm",
+      "input_exponent": -4,
+      "weight_exponent": -9,
+      "output_exponent": -6,
+      "margin": 7
+    },
+    {
+      "name": "/Mul",
+      "type": "Mul",
+      "input_exponent": -7,
+      "weight_exponent": -7,
+      "output_exponent": -8,
+      "margin": 6
+    }
+  ],
+  "coarsening_repairs": [],
+  "residual_scale_contract": "-8, fixed in QAT before calibration; no accumulator repairs",
+  "bytes": 139584,
+  "sha256": "fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3",
+  "calibration_scalar_min": -10.0,
+  "calibration_scalar_max": 10.0,
+  "tests_scored": false
+}

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "preprocessor_abi_version": 2,
+  "measurement_rounding": "round acquired measurements and temperature through float32 before optics-core preprocessing for bridge parity",
+  "concentration_units": "native registry ISF units",
+  "sers": {
+    "shape": [
+      1,
+      18,
+      256
+    ],
+    "order": "spot-major, wavenumber-bin increasing 400..1800 cm^-1",
+    "conditioning": "raw divided by train-only per-spot std"
+  },
+  "baseline_log": {
+    "shape": [
+      1,
+      21
+    ],
+    "transform": "log1p(max(baseline_native_ISF,0)/healthy_ISF_reference_width)",
+    "analyte_order": "registry order excluding index 6"
+  },
+  "scalars": [
+    {
+      "offset": 0,
+      "count": 4,
+      "name": "Zone1 EC uA"
+    },
+    {
+      "offset": 4,
+      "count": 25,
+      "name": "UV-Vis-NIR absorbance AU"
+    },
+    {
+      "offset": 29,
+      "count": 3,
+      "name": "fluorescence source relative units"
+    },
+    {
+      "offset": 32,
+      "count": 5,
+      "name": "temperature C, calibrated sodium M, calibrated MBA gain, spike threshold, detector sigma AU"
+    },
+    {
+      "offset": 37,
+      "count": 1,
+      "name": "revision A=0 B=1"
+    },
+    {
+      "offset": 38,
+      "count": 3,
+      "name": "decoded inverse QC bits 0..2"
+    },
+    {
+      "offset": 41,
+      "count": 6,
+      "name": "decoded sample warning bits 0..5"
+    },
+    {
+      "offset": 47,
+      "count": 21,
+      "name": "baseline_log"
+    },
+    {
+      "offset": 68,
+      "count": 21,
+      "name": "inverse validity, excluding TAC"
+    },
+    {
+      "offset": 89,
+      "count": 10,
+      "name": "dilution, curc_dil_M, lipemia, optical_residual_rms, corrected_fluor[3], fouling, HOMA_IR, Kyn_Trp_x100"
+    },
+    {
+      "offset": 99,
+      "count": 18,
+      "name": "public features spot ratios; controls 15/16 set zero; sodium at 17"
+    },
+    {
+      "offset": 117,
+      "count": 18,
+      "name": "ratio availability, controls 15/16 false"
+    }
+  ],
+  "scalar_scaling": "(value - train_mean)/train_std using training/artifacts/scaling.npz",
+  "decoding": "max(expm1(output_log),0) * healthy_ISF_reference_width; TAC unavailable",
+  "fallback": "validation-selected per-revision per-analyte model or baseline, in training/artifacts/fallback_policy.json",
+  "nuisance_state_for_model": false,
+  "physical_ESP32_S3_verified": false,
+  "abi_header_sha256": "266ec5ffc108db59207cae28539ed70fe7f4165270b59c874b83a1a144ce5109",
+  "normalization_sha256": "6d63463754eaf3ed6cef2431cc9dfef666f86f1efb1e22df6b56404e558be598",
+  "model_input_names": {
+    "residual": [
+      "sers",
+      "scalars",
+      "baseline_log"
+    ],
+    "direct": [
+      "sers",
+      "scalars"
+    ]
+  },
+  "target_int8": {
+    "sers_shape": [
+      1,
+      256,
+      18
+    ],
+    "dtype": "signed int8",
+    "input_layout_conversion": "explicit NCL -> NWC",
+    "quantization": "symmetric power-of-two ROUND_HALF_UP",
+    "alignment_bytes": 16,
+    "buffer_struct_bytes": 4784,
+    "profile_header": "immunotrace_quantization_profile.h",
+    "profile_json": "quantization_config.json",
+    "adapter_header": "immunotrace_quantized_inputs.h"
+  }
+}

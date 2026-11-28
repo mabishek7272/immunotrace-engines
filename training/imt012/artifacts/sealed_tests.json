@@ -1,0 +1,9 @@
+{
+  "status": "generated but never scored",
+  "sha256": {
+    "TEST_NOISE_A.npz": "f46b81e06e9cdcaaf61029340dff139c4d07dd7a695a8e4b84ad128911cc6715",
+    "TEST_NOISE_B.npz": "cf1738a3585a26d3a457e96f0a890df3540f075375653167fbf13bd638d79e25",
+    "TEST_ID_A.npz": "644742b942ddc778896807b39250504baf571a681ca78cc72fbbd5fde21c955e",
+    "TEST_ID_B.npz": "6d400183a616d30f4e513268a196456f208f795332279a34c86f40414361b0a2"
+  }
+}

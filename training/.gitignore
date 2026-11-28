@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.so
+.venv-ppq/
+**/artifacts/*.npz
+**/artifacts/*_resume.pt
+artifacts/development_before_namespace_fix/
+firmware/

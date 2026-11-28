@@ -1,0 +1,75 @@
+---
+tests_scored: true
+evaluation_date: 2026-11-26
+single_pass: true
+---
+# IMT-013 held-out test results
+
+One authorized read-only pass scored 48,000 frozen spectra: TEST_ID and TEST_NOISE, each with 12,000 Revision A and 12,000 Revision B records. There was no retraining, recalibration, gate selection or export. Frozen IMT-013 stop-gate/export metadata remains unchanged; tests_scored is recorded only in this new report and new evaluation evidence.
+
+## Integrity and reproducibility
+
+Both frozen binaries remain **139,584 bytes**, SHA-256 `b59cc834525a86de94b9f096698ff6b6661a8e94a88dbb7c01fca038515ffe29`. All 174 protected prior files and all 79 snapshotted IMT-013 files remain byte-identical after scoring, including weights, scaling, per-revision masks, binaries, source and sealed TEST arrays.
+
+Master seed: 20261127; held-out split namespaces and Rust seeds are recorded in the unchanged `training/imt013/artifacts/splits.json`. Inference was deterministic CPU host execution. The single pass took **33.903 seconds**, including per-sample Rust preprocessing, adapter operations, inference, result persistence and final integrity checks. This is not ESP32-S3 latency.
+
+The create-exclusive `training/imt013_eval/results/scoring.started.json` marker was created before opening any held-out tensor arrays. A completed marker and saved predictions prevent needing another forward pass to audit or render results.
+
+## Joint pass counts /21 and /22
+
+A joint pass requires both MAPE<5% and MAE/healthy-ISF-reference-width<5%. No QC filtering is applied. The 21 identifiable heads use the same baseline-valid, finite-prediction sample intersection across all four variants. Per-analyte valid/unavailable counts are retained in the CSV. For all 22 scoring, neural TAC is evaluated on all 12,000 records per cohort; analytical TAC is unavailable (n=0), has no numerical metric and counts as no pass. No missing baseline TAC values are replaced with zeros.
+
+Each IMT-013 cell shows **passes/21; passes/22**. IMT-012 is its frozen selected_int8 /21 reference on different subjects/seeds.
+
+| Variant | TEST_ID A | TEST_ID B | TEST_NOISE A | TEST_NOISE B |
+|---|---:|---:|---:|---:|
+|baseline|7/21; 7/22|7/21; 7/22|4/21; 4/22|4/21; 4/22|
+|fp32_gated|9/21; 9/22|7/21; 7/22|5/21; 5/22|5/21; 5/22|
+|raw_int8|8/21; 8/22|7/21; 7/22|6/21; 6/22|5/21; 5/22|
+|selected_int8|8/21; 8/22|7/21; 7/22|4/21; 4/22|5/21; 5/22|
+|IMT-012 selected_int8 reference|6/21|7/21|4/21|5/21|
+
+The all-analyte 5% target is not met. These test results do not change any validation-selected mask, quality flag, checkpoint or calibration.
+
+## Enabled neural heads: selected_int8 metrics
+
+Cells show **R² / MAPE% / range-normalized MAE%**. **NEW** marks a selected_int8 joint pass where the analytical baseline fails on the same IMT-013 cohort. An unmarked pass was already a baseline pass. TAC is a direct trend head with no analytical comparator. Full precision, sample counts and all variants appear in the CSV.
+
+| Rev | Enabled head | TEST_ID: R² / MAPE% / Range MAE% | TEST_NOISE: R² / MAPE% / Range MAE% | Joint pass ID / noise |
+|---|---|---|---|---|
+|A|Tryptophan|-76.8764 / 119.6270 / 217.2759|-422.3565 / 269.4730 / 491.8241|FAIL / FAIL|
+|A|Non_Urate_TAC|0.0862 / 18.0038 / 26.6614|0.0910 / 18.1609 / 26.8169|FAIL / FAIL|
+|A|Insulin|0.9921 / 3.6284 / 9.2900|0.9894 / 4.3250 / 11.2156|FAIL / FAIL|
+|A|C_Peptide|0.5007 / 55.0972 / 56.0792|-0.6574 / 104.4208 / 97.9044|FAIL / FAIL|
+|A|Free_Cortisol|-6.5989 / 71.1840 / 53.7925|-7.1998 / 74.0029 / 55.4161|FAIL / FAIL|
+|A|DHEA_S|0.9884 / 4.2328 / 2.3534 **NEW**|0.9831 / 5.0233 / 2.8423|PASS / FAIL|
+|A|Free_Testosterone|0.9806 / 3.4784 / 87.8715|0.9639 / 5.3421 / 128.1250|FAIL / FAIL|
+|A|IL_6|0.9718 / 4.1092 / 20.1885|0.9583 / 4.7357 / 24.5133|FAIL / FAIL|
+|A|hs_CRP|0.9891 / 53.5832 / 41.0880|0.9792 / 70.4624 / 58.0670|FAIL / FAIL|
+|A|MMP_3|0.9603 / 5.2192 / 4.1396|0.9535 / 5.6279 / 4.5850|FAIL / FAIL|
+|A|Kynurenine|0.9626 / 9.6623 / 17.0457|0.9489 / 11.6188 / 20.3923|FAIL / FAIL|
+|B|Extracellular_GSH|0.4589 / 19.7905 / 18.4541|-0.0790 / 26.0605 / 24.3307|FAIL / FAIL|
+|B|Tryptophan|0.0411 / 15.5197 / 28.2456|-1.5504 / 22.7190 / 41.7480|FAIL / FAIL|
+|B|Non_Urate_TAC|0.0875 / 17.9795 / 26.7682|0.0881 / 17.8172 / 26.5742|FAIL / FAIL|
+|B|Insulin|0.9593 / 5.4097 / 17.0456|0.9491 / 5.8895 / 19.5898|FAIL / FAIL|
+|B|C_Peptide|0.8027 / 34.3949 / 37.0438|0.6221 / 49.1900 / 50.3981|FAIL / FAIL|
+|B|Free_Cortisol|-0.6491 / 36.7409 / 29.8379|-0.7269 / 37.8282 / 30.4278|FAIL / FAIL|
+|B|DHEA_S|0.9933 / 3.1958 / 1.8600|0.9908 / 3.6862 / 2.1402 **NEW**|PASS / PASS|
+|B|Free_Testosterone|0.8956 / 7.3613 / 230.2354|0.8937 / 8.6837 / 228.2313|FAIL / FAIL|
+|B|IL_6|0.9497 / 5.4927 / 34.1865|0.9448 / 5.6613 / 36.4291|FAIL / FAIL|
+|B|MMP_3|0.8729 / 7.3369 / 7.1782|0.8809 / 7.7685 / 7.4493|FAIL / FAIL|
+|B|ALT1_Proxy|0.9471 / 4.4759 / 5.6893|0.9359 / 5.0517 / 6.8101|FAIL / FAIL|
+|B|Kynurenine|0.9888 / 5.6117 / 9.9052|0.9836 / 6.7484 / 12.0115|FAIL / FAIL|
+
+## Newly crossed gates and contextual IMT-012 comparison
+
+| Cohort | New vs same-cohort analytical baseline | New vs frozen IMT-012 selected_int8 | Lost vs frozen IMT-012 selected_int8 |
+|---|---|---|---|
+|TEST_ID A|DHEA_S|ALT1_Proxy, DHEA_S|none|
+|TEST_ID B|none|none|none|
+|TEST_NOISE A|none|none|none|
+|TEST_NOISE B|DHEA_S|none|none|
+
+IMT-012 and IMT-013 subjects and seeds differ. Historical counts and named gate changes provide context, not a paired-subject effect estimate. No historical or held-out results were used to tune IMT-013.
+
+

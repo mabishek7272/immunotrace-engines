@@ -1,0 +1,10 @@
+   Compiling immunotrace-features014 v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/crates/immunotrace-features014)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.72s
+     Running tests/parity.rs (target/debug/build/immunotrace-features014/7fd13638c2ece5d0/out/parity-7fd13638c2ece5d0)
+
+running 1 test
+negative half-steps -> 0/-1/-2: 0 LSB; all tensor names and 16-byte alignment verified
+test negative_half_steps_and_named_aligned_bindings ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+

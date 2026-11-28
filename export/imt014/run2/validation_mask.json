@@ -1,0 +1,1104 @@
+{
+  "revisions": {
+    "A": {
+      "enabled": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "mask": 1817732,
+      "calibrated_valid_mask": 2671634,
+      "validation": {
+        "VAL_ID": {
+          "joint_passes_22": 10,
+          "joint_passes_supported_21": 10,
+          "metrics": [
+            {
+              "index": 0,
+              "MAPE_pct": 1.3038190603256226,
+              "range_MAE_pct": 4.483839988708496,
+              "R2": 0.9963765740394592,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 1,
+              "MAPE_pct": 1.7710669040679932,
+              "range_MAE_pct": 1.5216021537780762,
+              "R2": 0.9988614320755005,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 2,
+              "MAPE_pct": 21.26075553894043,
+              "range_MAE_pct": 7.816013813018799,
+              "R2": 0.8950994610786438,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 3,
+              "MAPE_pct": 3.414231538772583,
+              "range_MAE_pct": 3.2861995697021484,
+              "R2": 0.9839239716529846,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 4,
+              "MAPE_pct": 1.3378790616989136,
+              "range_MAE_pct": 1.440058946609497,
+              "R2": 0.996911346912384,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 5,
+              "MAPE_pct": 13.384263038635254,
+              "range_MAE_pct": 24.826576232910156,
+              "R2": 0.3927805423736572,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 6,
+              "MAPE_pct": 18.29791831970215,
+              "range_MAE_pct": 27.367568969726562,
+              "R2": 0.10239672660827637,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 7,
+              "MAPE_pct": 2.8921217918395996,
+              "range_MAE_pct": 8.35385799407959,
+              "R2": 0.9917286038398743,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 8,
+              "MAPE_pct": 32.84587860107422,
+              "range_MAE_pct": 35.16316604614258,
+              "R2": 0.8252801895141602,
+              "joint_pass": false,
+              "count": 1789
+            },
+            {
+              "index": 9,
+              "MAPE_pct": 35.038143157958984,
+              "range_MAE_pct": 24.80987548828125,
+              "R2": 0.05267024040222168,
+              "joint_pass": false,
+              "count": 1635
+            },
+            {
+              "index": 10,
+              "MAPE_pct": 3.7161357402801514,
+              "range_MAE_pct": 2.05942440032959,
+              "R2": 0.9903622269630432,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 11,
+              "MAPE_pct": 4.628137111663818,
+              "range_MAE_pct": 87.55943298339844,
+              "R2": 0.982094943523407,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 12,
+              "MAPE_pct": 14.632111549377441,
+              "range_MAE_pct": 4.851315975189209,
+              "R2": 0.957978367805481,
+              "joint_pass": false,
+              "count": 2393
+            },
+            {
+              "index": 13,
+              "MAPE_pct": 3.0682873725891113,
+              "range_MAE_pct": 16.975017547607422,
+              "R2": 0.9648704528808594,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 14,
+              "MAPE_pct": 1.5183758735656738,
+              "range_MAE_pct": 1.6450421810150146,
+              "R2": 0.9992504715919495,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 15,
+              "MAPE_pct": 3.1695337295532227,
+              "range_MAE_pct": 4.030527591705322,
+              "R2": 0.9962226748466492,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 16,
+              "MAPE_pct": 43.383277893066406,
+              "range_MAE_pct": 35.26934051513672,
+              "R2": 0.9928898811340332,
+              "joint_pass": false,
+              "count": 2072
+            },
+            {
+              "index": 17,
+              "MAPE_pct": 4.751768589019775,
+              "range_MAE_pct": 4.326991558074951,
+              "R2": 0.9510970115661621,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 18,
+              "MAPE_pct": 5.697038650512695,
+              "range_MAE_pct": 3.8212437629699707,
+              "R2": 0.9889747500419617,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 19,
+              "MAPE_pct": 2.6672489643096924,
+              "range_MAE_pct": 2.941366672515869,
+              "R2": 0.9923185706138611,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 20,
+              "MAPE_pct": 8.270641326904297,
+              "range_MAE_pct": 14.954998016357422,
+              "R2": 0.9705191850662231,
+              "joint_pass": false,
+              "count": 2391
+            },
+            {
+              "index": 21,
+              "MAPE_pct": 1.527688980102539,
+              "range_MAE_pct": 1.075743556022644,
+              "R2": 0.9972456097602844,
+              "joint_pass": true,
+              "count": 2400
+            }
+          ]
+        },
+        "VAL_NOISE": {
+          "joint_passes_22": 7,
+          "joint_passes_supported_21": 7,
+          "metrics": [
+            {
+              "index": 0,
+              "MAPE_pct": 3.0831120014190674,
+              "range_MAE_pct": 10.729063034057617,
+              "R2": 0.9807142615318298,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 1,
+              "MAPE_pct": 3.8121323585510254,
+              "range_MAE_pct": 3.3391497135162354,
+              "R2": 0.993939220905304,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 2,
+              "MAPE_pct": 33.11124038696289,
+              "range_MAE_pct": 12.695301055908203,
+              "R2": 0.7328052520751953,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 3,
+              "MAPE_pct": 6.710771560668945,
+              "range_MAE_pct": 6.3180365562438965,
+              "R2": 0.945117175579071,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 4,
+              "MAPE_pct": 3.024693489074707,
+              "range_MAE_pct": 3.321514368057251,
+              "R2": 0.9849466681480408,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 5,
+              "MAPE_pct": 13.914641380310059,
+              "range_MAE_pct": 25.763744354248047,
+              "R2": 0.3789610266685486,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 6,
+              "MAPE_pct": 17.97222137451172,
+              "range_MAE_pct": 27.01551055908203,
+              "R2": 0.08530235290527344,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 7,
+              "MAPE_pct": 3.6351513862609863,
+              "range_MAE_pct": 10.794429779052734,
+              "R2": 0.9875756502151489,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 8,
+              "MAPE_pct": 36.111549377441406,
+              "range_MAE_pct": 38.31399154663086,
+              "R2": 0.8063726425170898,
+              "joint_pass": false,
+              "count": 1570
+            },
+            {
+              "index": 9,
+              "MAPE_pct": 33.49986267089844,
+              "range_MAE_pct": 24.89705467224121,
+              "R2": 0.020181715488433838,
+              "joint_pass": false,
+              "count": 1581
+            },
+            {
+              "index": 10,
+              "MAPE_pct": 4.986109733581543,
+              "range_MAE_pct": 2.692737340927124,
+              "R2": 0.9850333333015442,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 11,
+              "MAPE_pct": 6.917973518371582,
+              "range_MAE_pct": 125.9714584350586,
+              "R2": 0.9647677540779114,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 12,
+              "MAPE_pct": 22.59487533569336,
+              "range_MAE_pct": 8.174981117248535,
+              "R2": 0.8907421231269836,
+              "joint_pass": false,
+              "count": 2357
+            },
+            {
+              "index": 13,
+              "MAPE_pct": 3.8046114444732666,
+              "range_MAE_pct": 20.16360092163086,
+              "R2": 0.9774062037467957,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 14,
+              "MAPE_pct": 2.232783794403076,
+              "range_MAE_pct": 2.381052255630493,
+              "R2": 0.998609185218811,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 15,
+              "MAPE_pct": 3.6059043407440186,
+              "range_MAE_pct": 4.744009017944336,
+              "R2": 0.9960559010505676,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 16,
+              "MAPE_pct": 59.49638366699219,
+              "range_MAE_pct": 51.56998062133789,
+              "R2": 0.9864220023155212,
+              "joint_pass": false,
+              "count": 1910
+            },
+            {
+              "index": 17,
+              "MAPE_pct": 5.026546955108643,
+              "range_MAE_pct": 4.191079616546631,
+              "R2": 0.9610059261322021,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 18,
+              "MAPE_pct": 10.19143295288086,
+              "range_MAE_pct": 6.77923583984375,
+              "R2": 0.9587811231613159,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 19,
+              "MAPE_pct": 3.1600897312164307,
+              "range_MAE_pct": 3.4656033515930176,
+              "R2": 0.9908299446105957,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 20,
+              "MAPE_pct": 10.17503833770752,
+              "range_MAE_pct": 18.51815414428711,
+              "R2": 0.9589859247207642,
+              "joint_pass": false,
+              "count": 2384
+            },
+            {
+              "index": 21,
+              "MAPE_pct": 2.3377151489257812,
+              "range_MAE_pct": 1.6568111181259155,
+              "R2": 0.993393063545227,
+              "joint_pass": true,
+              "count": 2400
+            }
+          ]
+        }
+      },
+      "selection_audit": [
+        {
+          "index": 0,
+          "combined_baseline_MAPE_plus_range_MAE": 0.09799917042255402,
+          "combined_neural_MAPE_plus_range_MAE": 0.09279037266969681,
+          "preserves_baseline_passing_groups": false,
+          "enabled": false
+        },
+        {
+          "index": 1,
+          "combined_baseline_MAPE_plus_range_MAE": 0.05221976339817047,
+          "combined_neural_MAPE_plus_range_MAE": 0.054740265011787415,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 2,
+          "combined_baseline_MAPE_plus_range_MAE": 0.3822211027145386,
+          "combined_neural_MAPE_plus_range_MAE": 0.3744165897369385,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 3,
+          "combined_baseline_MAPE_plus_range_MAE": 0.09864620864391327,
+          "combined_neural_MAPE_plus_range_MAE": 0.1459299921989441,
+          "preserves_baseline_passing_groups": false,
+          "enabled": false
+        },
+        {
+          "index": 4,
+          "combined_baseline_MAPE_plus_range_MAE": 0.04562072455883026,
+          "combined_neural_MAPE_plus_range_MAE": 0.06486852467060089,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 7,
+          "combined_baseline_MAPE_plus_range_MAE": 0.22637104988098145,
+          "combined_neural_MAPE_plus_range_MAE": 0.12837781012058258,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 10,
+          "combined_baseline_MAPE_plus_range_MAE": 0.13511644303798676,
+          "combined_neural_MAPE_plus_range_MAE": 0.06727203726768494,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 11,
+          "combined_baseline_MAPE_plus_range_MAE": 1.4348344802856445,
+          "combined_neural_MAPE_plus_range_MAE": 1.125385046005249,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 12,
+          "combined_baseline_MAPE_plus_range_MAE": 0.2519514858722687,
+          "combined_neural_MAPE_plus_range_MAE": 0.2508387267589569,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 13,
+          "combined_baseline_MAPE_plus_range_MAE": 0.3905954957008362,
+          "combined_neural_MAPE_plus_range_MAE": 0.22005756199359894,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 14,
+          "combined_baseline_MAPE_plus_range_MAE": 0.03888627141714096,
+          "combined_neural_MAPE_plus_range_MAE": 0.04845646023750305,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 15,
+          "combined_baseline_MAPE_plus_range_MAE": 0.10586854815483093,
+          "combined_neural_MAPE_plus_range_MAE": 0.07774987071752548,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 16,
+          "combined_baseline_MAPE_plus_range_MAE": 1.5392467975616455,
+          "combined_neural_MAPE_plus_range_MAE": 0.942001461982727,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 17,
+          "combined_baseline_MAPE_plus_range_MAE": 0.11945322155952454,
+          "combined_neural_MAPE_plus_range_MAE": 0.09148193895816803,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 18,
+          "combined_baseline_MAPE_plus_range_MAE": 0.13244475424289703,
+          "combined_neural_MAPE_plus_range_MAE": 0.13533781468868256,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 19,
+          "combined_baseline_MAPE_plus_range_MAE": 0.08801037073135376,
+          "combined_neural_MAPE_plus_range_MAE": 0.06117154657840729,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 20,
+          "combined_baseline_MAPE_plus_range_MAE": 0.6253088712692261,
+          "combined_neural_MAPE_plus_range_MAE": 0.25955408811569214,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 21,
+          "combined_baseline_MAPE_plus_range_MAE": 0.03298979252576828,
+          "combined_neural_MAPE_plus_range_MAE": 0.04575920104980469,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        }
+      ],
+      "direct_always": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "residual_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "note": "four direct heads always used; enablement is distinct from calibrated quality"
+    },
+    "B": {
+      "enabled": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "mask": 1813641,
+      "calibrated_valid_mask": 2114578,
+      "validation": {
+        "VAL_ID": {
+          "joint_passes_22": 8,
+          "joint_passes_supported_21": 8,
+          "metrics": [
+            {
+              "index": 0,
+              "MAPE_pct": 1.2748289108276367,
+              "range_MAE_pct": 4.440093040466309,
+              "R2": 0.9965031743049622,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 1,
+              "MAPE_pct": 1.2967309951782227,
+              "range_MAE_pct": 1.1876193284988403,
+              "R2": 0.9992868304252625,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 2,
+              "MAPE_pct": 11.779050827026367,
+              "range_MAE_pct": 3.9278316497802734,
+              "R2": 0.9730352163314819,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 3,
+              "MAPE_pct": 17.575002670288086,
+              "range_MAE_pct": 16.873104095458984,
+              "R2": 0.5714908242225647,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 4,
+              "MAPE_pct": 1.1588618755340576,
+              "range_MAE_pct": 1.2553460597991943,
+              "R2": 0.9977419972419739,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 5,
+              "MAPE_pct": 13.669135093688965,
+              "range_MAE_pct": 24.995365142822266,
+              "R2": 0.4136503338813782,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 6,
+              "MAPE_pct": 18.119598388671875,
+              "range_MAE_pct": 26.663801193237305,
+              "R2": 0.10988855361938477,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 7,
+              "MAPE_pct": 4.351173400878906,
+              "range_MAE_pct": 16.494014739990234,
+              "R2": 0.9598186016082764,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 8,
+              "MAPE_pct": 30.654218673706055,
+              "range_MAE_pct": 32.37639236450195,
+              "R2": 0.8517957925796509,
+              "joint_pass": false,
+              "count": 2043
+            },
+            {
+              "index": 9,
+              "MAPE_pct": 30.472576141357422,
+              "range_MAE_pct": 23.0911922454834,
+              "R2": 0.0990341305732727,
+              "joint_pass": false,
+              "count": 1904
+            },
+            {
+              "index": 10,
+              "MAPE_pct": 2.6206932067871094,
+              "range_MAE_pct": 1.5079156160354614,
+              "R2": 0.9956286549568176,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 11,
+              "MAPE_pct": 8.176763534545898,
+              "range_MAE_pct": 225.5805206298828,
+              "R2": 0.8975225687026978,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 12,
+              "MAPE_pct": 7.929564476013184,
+              "range_MAE_pct": 2.6220786571502686,
+              "R2": 0.9886900782585144,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 13,
+              "MAPE_pct": 4.520461082458496,
+              "range_MAE_pct": 35.82806396484375,
+              "R2": 0.945317268371582,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 14,
+              "MAPE_pct": 1.4071342945098877,
+              "range_MAE_pct": 1.6031850576400757,
+              "R2": 0.9990946650505066,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 15,
+              "MAPE_pct": 3.976536989212036,
+              "range_MAE_pct": 5.333230495452881,
+              "R2": 0.9895278215408325,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 16,
+              "MAPE_pct": 34.935054779052734,
+              "range_MAE_pct": 25.53594207763672,
+              "R2": 0.9956493377685547,
+              "joint_pass": false,
+              "count": 2227
+            },
+            {
+              "index": 17,
+              "MAPE_pct": 6.553616523742676,
+              "range_MAE_pct": 5.431492805480957,
+              "R2": 0.9405791759490967,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 18,
+              "MAPE_pct": 3.0422751903533936,
+              "range_MAE_pct": 2.14412784576416,
+              "R2": 0.9962581396102905,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 19,
+              "MAPE_pct": 3.3817365169525146,
+              "range_MAE_pct": 4.380630970001221,
+              "R2": 0.9717535376548767,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 20,
+              "MAPE_pct": 5.553141117095947,
+              "range_MAE_pct": 9.545844078063965,
+              "R2": 0.9899052381515503,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 21,
+              "MAPE_pct": 1.8051894903182983,
+              "range_MAE_pct": 1.340044617652893,
+              "R2": 0.995655357837677,
+              "joint_pass": true,
+              "count": 2400
+            }
+          ]
+        },
+        "VAL_NOISE": {
+          "joint_passes_22": 5,
+          "joint_passes_supported_21": 5,
+          "metrics": [
+            {
+              "index": 0,
+              "MAPE_pct": 2.7949438095092773,
+              "range_MAE_pct": 9.749321937561035,
+              "R2": 0.9835227727890015,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 1,
+              "MAPE_pct": 3.212066650390625,
+              "range_MAE_pct": 2.8617751598358154,
+              "R2": 0.9939022660255432,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 2,
+              "MAPE_pct": 19.060537338256836,
+              "range_MAE_pct": 6.706710338592529,
+              "R2": 0.9176734685897827,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 3,
+              "MAPE_pct": 22.159194946289062,
+              "range_MAE_pct": 21.257898330688477,
+              "R2": 0.22226274013519287,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 4,
+              "MAPE_pct": 2.9384303092956543,
+              "range_MAE_pct": 3.192504405975342,
+              "R2": 0.9860390424728394,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 5,
+              "MAPE_pct": 13.173039436340332,
+              "range_MAE_pct": 24.57059097290039,
+              "R2": 0.3872475028038025,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 6,
+              "MAPE_pct": 17.967815399169922,
+              "range_MAE_pct": 26.517316818237305,
+              "R2": 0.09459716081619263,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 7,
+              "MAPE_pct": 5.003916263580322,
+              "range_MAE_pct": 19.42818260192871,
+              "R2": 0.9461144208908081,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 8,
+              "MAPE_pct": 34.544090270996094,
+              "range_MAE_pct": 36.573974609375,
+              "R2": 0.826113224029541,
+              "joint_pass": false,
+              "count": 1802
+            },
+            {
+              "index": 9,
+              "MAPE_pct": 33.80284118652344,
+              "range_MAE_pct": 24.626129150390625,
+              "R2": 0.09577399492263794,
+              "joint_pass": false,
+              "count": 1898
+            },
+            {
+              "index": 10,
+              "MAPE_pct": 3.332334280014038,
+              "range_MAE_pct": 1.9051711559295654,
+              "R2": 0.9928054809570312,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 11,
+              "MAPE_pct": 10.279512405395508,
+              "range_MAE_pct": 236.69735717773438,
+              "R2": 0.8891621232032776,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 12,
+              "MAPE_pct": 12.839460372924805,
+              "range_MAE_pct": 4.318807125091553,
+              "R2": 0.9675010442733765,
+              "joint_pass": false,
+              "count": 2394
+            },
+            {
+              "index": 13,
+              "MAPE_pct": 5.016162872314453,
+              "range_MAE_pct": 38.0937385559082,
+              "R2": 0.9501267075538635,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 14,
+              "MAPE_pct": 2.0745656490325928,
+              "range_MAE_pct": 2.6453542709350586,
+              "R2": 0.9968258738517761,
+              "joint_pass": true,
+              "count": 2400
+            },
+            {
+              "index": 15,
+              "MAPE_pct": 4.710145473480225,
+              "range_MAE_pct": 6.210630893707275,
+              "R2": 0.9882071018218994,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 16,
+              "MAPE_pct": 44.22250747680664,
+              "range_MAE_pct": 33.631385803222656,
+              "R2": 0.9933726191520691,
+              "joint_pass": false,
+              "count": 2087
+            },
+            {
+              "index": 17,
+              "MAPE_pct": 7.596606254577637,
+              "range_MAE_pct": 6.784068584442139,
+              "R2": 0.9117003679275513,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 18,
+              "MAPE_pct": 5.084999084472656,
+              "range_MAE_pct": 3.4275357723236084,
+              "R2": 0.9901203513145447,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 19,
+              "MAPE_pct": 4.04075813293457,
+              "range_MAE_pct": 5.395627975463867,
+              "R2": 0.9607234001159668,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 20,
+              "MAPE_pct": 6.643795013427734,
+              "range_MAE_pct": 11.580944061279297,
+              "R2": 0.9847244620323181,
+              "joint_pass": false,
+              "count": 2400
+            },
+            {
+              "index": 21,
+              "MAPE_pct": 3.009786605834961,
+              "range_MAE_pct": 2.3037407398223877,
+              "R2": 0.9857764840126038,
+              "joint_pass": true,
+              "count": 2400
+            }
+          ]
+        }
+      },
+      "selection_audit": [
+        {
+          "index": 0,
+          "combined_baseline_MAPE_plus_range_MAE": 0.09252707660198212,
+          "combined_neural_MAPE_plus_range_MAE": 0.09129594266414642,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 1,
+          "combined_baseline_MAPE_plus_range_MAE": 0.042790960520505905,
+          "combined_neural_MAPE_plus_range_MAE": 0.045589789748191833,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 2,
+          "combined_baseline_MAPE_plus_range_MAE": 0.20737065374851227,
+          "combined_neural_MAPE_plus_range_MAE": 0.20777851343154907,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 3,
+          "combined_baseline_MAPE_plus_range_MAE": 0.5800693035125732,
+          "combined_neural_MAPE_plus_range_MAE": 0.3893260061740875,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 4,
+          "combined_baseline_MAPE_plus_range_MAE": 0.042725712060928345,
+          "combined_neural_MAPE_plus_range_MAE": 0.05238422751426697,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 7,
+          "combined_baseline_MAPE_plus_range_MAE": 0.3926268219947815,
+          "combined_neural_MAPE_plus_range_MAE": 0.2263864278793335,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 10,
+          "combined_baseline_MAPE_plus_range_MAE": 0.08138670772314072,
+          "combined_neural_MAPE_plus_range_MAE": 0.046830568462610245,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 11,
+          "combined_baseline_MAPE_plus_range_MAE": 4.000336647033691,
+          "combined_neural_MAPE_plus_range_MAE": 2.4036707878112793,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 12,
+          "combined_baseline_MAPE_plus_range_MAE": 0.13850820064544678,
+          "combined_neural_MAPE_plus_range_MAE": 0.1420505791902542,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 13,
+          "combined_baseline_MAPE_plus_range_MAE": 0.6839340925216675,
+          "combined_neural_MAPE_plus_range_MAE": 0.41729211807250977,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 14,
+          "combined_baseline_MAPE_plus_range_MAE": 0.03865119814872742,
+          "combined_neural_MAPE_plus_range_MAE": 0.04679051786661148,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 15,
+          "combined_baseline_MAPE_plus_range_MAE": 0.12914301455020905,
+          "combined_neural_MAPE_plus_range_MAE": 0.10115271806716919,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 16,
+          "combined_baseline_MAPE_plus_range_MAE": 0.8902474641799927,
+          "combined_neural_MAPE_plus_range_MAE": 0.6888038516044617,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 17,
+          "combined_baseline_MAPE_plus_range_MAE": 0.17592105269432068,
+          "combined_neural_MAPE_plus_range_MAE": 0.1318289190530777,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 18,
+          "combined_baseline_MAPE_plus_range_MAE": 0.06849469244480133,
+          "combined_neural_MAPE_plus_range_MAE": 0.0724896490573883,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        },
+        {
+          "index": 19,
+          "combined_baseline_MAPE_plus_range_MAE": 0.12120087444782257,
+          "combined_neural_MAPE_plus_range_MAE": 0.08599376678466797,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 20,
+          "combined_baseline_MAPE_plus_range_MAE": 0.36010316014289856,
+          "combined_neural_MAPE_plus_range_MAE": 0.16661861538887024,
+          "preserves_baseline_passing_groups": true,
+          "enabled": true
+        },
+        {
+          "index": 21,
+          "combined_baseline_MAPE_plus_range_MAE": 0.04229380935430527,
+          "combined_neural_MAPE_plus_range_MAE": 0.047338809818029404,
+          "preserves_baseline_passing_groups": true,
+          "enabled": false
+        }
+      ],
+      "direct_always": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "residual_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "note": "four direct heads always used; enablement is distinct from calibrated quality"
+    }
+  },
+  "guard": "pooled per-revision MAPE+RangeMAE improves; preserve each baseline-passing distribution; direct heads always used",
+  "tests_scored": false
+}

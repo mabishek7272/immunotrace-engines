@@ -1,0 +1,42 @@
+---
+tests_scored: true
+protocol: TP-ML-02
+single_pass: true
+---
+# IMT-014 final sealed evaluation and TP-ML-02 readiness
+
+One authorized read-only TEST pass scored 48000 spectra, plus 9600 validation records under the exact same frozen residual masks for FP32 and INT8. No weights, training scripts, normalization, calibration, masks or export bytes were changed. Host scoring/evidence persistence/integrity checking took 27.515s; this is not device latency.
+
+Both ESP-DL binaries remain 139584 bytes, SHA-256 `fb74929988c5687c83a94cf1450a6902d41d2d76fabd074a4f4d4f7d12d5d8b3`. All 276 protected prior files, four sealed TEST source hashes, frozen core/header and the additional IMT-014 pre-scoring snapshot remain unchanged. The create-exclusive marker is `reports/IMT-014_scoring.started.json`; model predictions and coverage masks are cached in reports/IMT-014_*_evidence.npz. Never delete the marker or rerun scoring.
+
+## Joint pass counts: /21 and /22
+
+A pass requires MAPE<5% AND MAE/healthy-ISF-reference-width<5%. The 21 identifiable analytes use identical common_inverse_valid intersections across all three variants. /22 adds diagnostic TAC on all_model_valid rows; analytical TAC remains unavailable, never a zero-filled estimate. The CSV separately discloses all_model_valid coverage, unavailable counts and both full and qc_mask==7 subsets. TAC trend error does not make it a measured clinical analyte.
+
+| Subset | Set | Rev | Baseline /21; /22 | FP32 /21; /22 | INT8 /21; /22 |
+|---|---|---|---:|---:|---:|
+|full|TEST_ID|A|7/21; 7/22|10/21; 10/22|10/21; 10/22|
+|full|TEST_ID|B|7/21; 7/22|8/21; 8/22|8/21; 8/22|
+|full|TEST_NOISE|A|4/21; 4/22|8/21; 8/22|7/21; 7/22|
+|full|TEST_NOISE|B|4/21; 4/22|5/21; 5/22|5/21; 5/22|
+|qc|TEST_ID|A|6/21; 6/22|10/21; 10/22|10/21; 10/22|
+|qc|TEST_ID|B|7/21; 7/22|8/21; 8/22|7/21; 7/22|
+|qc|TEST_NOISE|A|4/21; 4/22|8/21; 8/22|7/21; 7/22|
+|qc|TEST_NOISE|B|6/21; 6/22|6/21; 6/22|6/21; 6/22|
+
+### All-model-valid coverage disclosure
+
+| Subset | Set | Rev | Baseline /21; /22 | FP32 /21; /22 | INT8 /21; /22 |
+|---|---|---|---:|---:|---:|
+|full|TEST_ID|A|7/21; 7/22|10/21; 10/22|10/21; 10/22|
+|full|TEST_ID|B|7/21; 7/22|8/21; 8/22|8/21; 8/22|
+|full|TEST_NOISE|A|4/21; 4/22|8/21; 8/22|7/21; 7/22|
+|full|TEST_NOISE|B|4/21; 4/22|5/21; 5/22|5/21; 5/22|
+|qc|TEST_ID|A|6/21; 6/22|10/21; 10/22|10/21; 10/22|
+|qc|TEST_ID|B|7/21; 7/22|8/21; 8/22|7/21; 7/22|
+|qc|TEST_NOISE|A|4/21; 4/22|8/21; 8/22|7/21; 7/22|
+|qc|TEST_NOISE|B|6/21; 6/22|6/21; 6/22|6/21; 6/22|
+
+Pass counts describe diagnostic model predictions, not permission to emit every head clinically. Frozen calibrated-mask capacity is seven analytes in A and five in B, further intersected with runtime availability. The CSV calibrated_valid_flag is the frozen revision flag as requested; the firmware applies the runtime intersection and hard TAC exclusion. Native baseline values are f64 core estimates; neural fallback retains exact f32 baseline-log bits before native decoding. Strict beats-baseline booleans can therefore reflect tiny rounding differences and do not establish clinical significance.
+
+

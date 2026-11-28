@@ -1,0 +1,8 @@
+[ 25%] Generating rust-target/release/libimt014_hil_runtime.a
+   Compiling imt014-hil-runtime v0.1.0 (/Users/reainmaker/Downloads/Project/Immunotrace/immunotrace-optics-engine/firmware/esp32s3_hil_imt014/rust)
+    Finished `release` profile [optimized] target(s) in 0.78s
+[ 25%] Built target rust_host
+[ 50%] Building CXX object host/CMakeFiles/policy_test.dir/policy_test.cpp.o
+[ 75%] Building CXX object host/CMakeFiles/policy_test.dir/__/main/imt014_policy.cpp.o
+[100%] Linking CXX executable policy_test
+[100%] Built target policy_test
